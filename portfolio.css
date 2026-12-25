@@ -204,3 +204,14 @@ dialog:has(img[src*="gholdi-open"]),dialog:has(img[src*="gholdi-cape"]){max-widt
 }
 #pace .school-mark{background:#ffcf36;padding:5px;box-sizing:border-box}
 #work-roles .entry p{align-self:start}
+#work-roles .entry{position:relative}
+.company-mark{position:absolute;left:0;top:23px;border-radius:11px;object-fit:contain}
+#work-roles :is(h4,small){padding-left:68px}
+#work-roles small{margin-bottom:18px}
+#education>div{width:min(100%,920px);margin-inline:auto}
+#education>h3{text-align:center}
+@media(max-width:850px){
+ .company-mark{width:44px;height:44px;border-radius:8px}
+ #work-roles :is(h4,small){padding-left:58px}
+ #work-roles h4{font-size:21px}
+}
