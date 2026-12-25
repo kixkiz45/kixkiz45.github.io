@@ -52,13 +52,12 @@
 <article id="fieldar"><button class="visual extra" data-gallery="2" aria-label="View Fieldar workspace and research results"><img loading="lazy" src="media/fieldar.jpg" alt="Fieldar’s new investigation workspace"><span class="expand">⤢</span></button><div class="type">Applied AI · Research & prediction</div><h3>Fieldar</h3><p>I built Fieldar to test product ideas with public data. I evaluated forecasts for Kenyan food prices, Austin service requests and New York City property filings.</p>
 <ul class="tags"><li>Applied AI</li><li>Predictive modeling</li><li>Field research</li></ul></article>
 <article id="co-op-city" class="showcase">
-<div class="type">Geospatial engineering · Simulation</div><h3><a href="./co-op-city-parking/">Co-op City Parking</a></h3>
-<p>An open parking spot can disappear before I even reach the block. I built Co-op City Parking to help drivers decide where to look when they arrive. The planner combines OpenStreetMap data with simulated traffic to recommend a stretch of Einstein Loop based on arrival time, destination and walking distance.</p>
-<ul class="tags"><li>React</li><li>TypeScript</li><li>Three.js</li><li>Python</li></ul>
-<div class="links"><a href="./co-op-city-parking/">Open full page ↗</a><a href="https://github.com/kixkiz45/Co-op-city-parking-app">Code ↗</a></div>
+<div class="type">Computer vision · Geospatial simulation</div><h3>Co-op City Parking</h3>
+<p>I built this prototype to help address Co-op City’s parking crisis. It tracks vehicles across eight simulated camera views and merges overlapping detections to avoid counting the same car twice. The planner uses curb occupancy, arrival time and walking distance to recommend where to park on Einstein Loop.</p>
+<ul class="tags"><li>Object tracking</li><li>Three.js</li><li>TypeScript</li><li>Python</li></ul>
+<div class="links"><a class="primary" href="./co-op-city-parking/">Open full app ↗</a><a href="https://github.com/kixkiz45/Co-op-city-parking-app">Code ↗</a></div>
 <div class="parking-stage">
-<div class="parking-bar"><span>Interactive demo · Simulated traffic</span><button type="button" id="expand-parking">Full screen ⛶</button></div>
-<iframe title="Co-op City Parking interactive street parking simulator" src="./co-op-city-parking/?embed=1&amp;v=2" loading="lazy" allowfullscreen></iframe>
+<iframe title="Co-op City Parking · Simulated traffic and playback controls" src="./co-op-city-parking/?embed=1&amp;v=3" loading="lazy"></iframe>
 </div></article>
 <article id="gholdi"><button class="visual extra" data-gallery="3" aria-label="Enlarge Gholdi preview"><img loading="lazy" src="media/gholdi-search.png" alt="Gholdi conversational search, illustrated with a gold headdress"><span class="expand">⤢</span></button><div class="type">Applied AI · Conversational search</div><h3>Gholdi</h3>
 <p>I helped fine-tune a Qwen model for GhanaMoves and used Python to index posts, captions and links. Gholdi expands queries with Ghanaian synonyms and spelling variants in Twi, Ga, Ewe and Pidgin, so people can find relevant content even when their wording differs from the original post.</p>
@@ -164,14 +163,4 @@
 <div class="bottom"><span>© Kissinger Kissi</span><a href="#top">Back to top ↑</a></div>
 </div></footer>
 <dialog aria-labelledby="gallery-title"><div class="bar"><h3 id="gallery-title"></h3><button id="close" aria-label="Close screenshots">×</button></div><div class="preview-window"><img id="preview" alt=""></div><div class="bar"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
-<script>
-const stage=document.querySelector('.parking-stage'), expandParking=document.querySelector('#expand-parking')
-if(!document.fullscreenEnabled)expandParking.hidden=true
-expandParking.onclick=async()=>{
- try{if(document.fullscreenElement===stage)await document.exitFullscreen()
- else await stage.requestFullscreen()}
- catch{location.href='./co-op-city-parking/'}
-}
-document.addEventListener('fullscreenchange',()=>expandParking.textContent=document.fullscreenElement===stage?'Exit full screen ⛶':'Full screen ⛶')
-</script>
 </body></html>

@@ -11,21 +11,18 @@
     <link rel="stylesheet" crossorigin href="./assets/index-D63ZsGHO.css">
   <script>if(self!==top)document.documentElement.classList.add("embedded")</script>
 <style>
-.embedded .curb-wire{display:none}
-.embedded .layout.resident{padding:10px 12px;gap:9px}
-.embedded .workspace-heading{margin:0;padding:0}
-.embedded .hero .story:not([open]){margin-block:0}
-.embedded .resident .stage-bar{gap:4px;padding:0}
-@media(min-width:960px){.embedded .workspace-heading{display:flex;min-height:0;height:0;overflow:hidden}.embedded .hero .story:not([open]) summary{position:static}.embedded .hero .story:not([open]){height:auto}}
-.embedded .hero .brand,.embedded .cora-invite,.embedded .hero .scenario-pick>span{display:none}
-.embedded .hero .hero-inner{padding:6px 12px;gap:6px 12px}
-.embedded .hero .scenario-pick{flex:1;min-width:0}
-.embedded .hero .scenario-pick select{min-height:34px;padding:5px;font-size:13px}
-.embedded .resident .scene-wrap:not(.monitoring) .scene-host{height:max(510px,calc(100dvh - 205px));min-height:0}
-@media(max-width:959px){
-.embedded .hero .synthetic-badge{display:none}
-.embedded .resident .scene-wrap:not(.monitoring) .scene-host{height:max(405px,calc(100dvh - 245px))}
-}
+.embedded .shell>.hero,.embedded .shell>footer,
+.embedded .resident>:not(.stage),.embedded .stage>:not(.scene3d,.playback,.notice),
+.embedded .scene3d>:not(.scene-wrap,.scene-credit),.embedded .cora-dock,
+.embedded .cora-map-alert,.embedded .playback>.muted{display:none!important}
+.embedded .layout.resident,.embedded .resident>.stage{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;margin:0;width:100%;max-width:none;height:100dvh;position:static}
+.embedded .resident .scene3d{display:flex;flex-direction:column;flex:1;min-height:0}
+.embedded .resident .scene-wrap{flex:1;min-height:0}
+.embedded .resident .scene-host{height:100%;min-height:0}
+.embedded .resident .scene-credit{float:none;margin:4px 10px;font-size:11px}
+.embedded .resident .playback{flex:none;padding:10px;flex-wrap:wrap}
+.embedded .resident .playback-row{flex-wrap:wrap}
+.embedded .resident .scene-hud{pointer-events:none}
 </style></head>
   <body>
     <div id="root"></div>

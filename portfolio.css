@@ -153,24 +153,19 @@ dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
 .showcase .triptych,.parking-stage{grid-column:1/-1;margin-top:26px;min-width:0}
 .more-grid .showcase .triptych{aspect-ratio:2.45}
 .parking-stage{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#152020;display:flex;flex-direction:column}
-.parking-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px;font-size:14px}
-.parking-bar button{color:var(--mint);white-space:nowrap;padding:6px}
 .parking-stage iframe{width:100%;border:0;height:clamp(630px,79svh,890px);background:white}
-.parking-stage:fullscreen{border-radius:0;border:none}
-.parking-stage:fullscreen iframe{flex:1}
 @media(max-width:980px){
 .projects .showcase{display:flex;align-items:stretch}
 .showcase>.tags,.more-grid .showcase>.links{justify-content:start;margin-top:17px}
 .more-grid .showcase .triptych{aspect-ratio:1.6}
-.parking-bar{padding:9px;font-size:12px}
 .parking-stage iframe{height:76svh}
 }
 #co-op-city .parking-stage{grid-row:3;margin:14px 0 6px}
 #co-op-city>p,#co-op-city>.links{grid-row:4}
-#co-op-city .parking-bar{padding:5px 15px}
-#co-op-city .parking-stage:not(:fullscreen) iframe{height:clamp(730px,88svh,1080px)}
+#co-op-city .parking-stage iframe{height:clamp(730px,88svh,1080px)}
 @media(max-width:980px){
 #co-op-city .parking-stage{order:1}
 #co-op-city>p,#co-op-city>.tags,#co-op-city>.links{order:2}
-#co-op-city .parking-stage:not(:fullscreen) iframe{height:clamp(665px,86svh,925px)}
+#co-op-city .parking-stage iframe{height:clamp(665px,86svh,925px)}
 }
+#co-op-city .links .primary{color:#101414;border:0}
