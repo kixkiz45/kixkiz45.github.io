@@ -133,3 +133,9 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .triptych .expand{z-index:1}
 dialog.long-page .preview-window{overflow:auto;max-height:67svh;overscroll-behavior:contain}
 dialog.long-page img{max-height:none}
+
+.visual:is([data-gallery="3"],[data-gallery="8"]){aspect-ratio:2}
+.visual:is([data-gallery="3"],[data-gallery="8"]):hover img{transform:none}
+.projects article:last-child:nth-child(odd){grid-column:1/-1}
+.projects article:last-child:nth-child(odd) .triptych{aspect-ratio:2.6}
+@media(max-width:760px){.projects article:last-child:nth-child(odd) .triptych{aspect-ratio:1.6}}
