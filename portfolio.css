@@ -36,10 +36,10 @@ p{color:var(--quiet);font-size:17px;line-height:1.65}
 .primary:hover{background:#c0f9e7;color:#101414;transform:translateY(-2px)}
 .github{gap:10px}
 .sculpture{position:relative;aspect-ratio:1;width:110%;margin-left:-5%;}
-#flight{position:absolute;inset:0 auto auto 0;z-index:4;pointer-events:none;mix-blend-mode:screen}
-.sculpture button{position:absolute;left:0;top:0;touch-action:none;cursor:grab;transition:none;clip-path:polygon(46% 0,100% 35%,91% 69%,53% 100%,0 66%,6% 34%)}
+#flight{position:absolute;inset:0 auto auto 0;z-index:4;pointer-events:none}
+.sculpture button{position:absolute;left:0;top:0;touch-action:none;cursor:grab;transition:none;-webkit-tap-highlight-color:transparent;user-select:none;background:none;border:0;box-shadow:none}
 .sculpture button:active{cursor:grabbing}
-.sculpture button:focus-visible{background:#9ce8cf55}
+.sculpture button:focus-visible{background:#9ce8cf22}
 .bar button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #596560;border-radius:50%;font-size:14px}
 .section{padding:70px 0 96px;border-top:1px solid var(--rule)}
 .sectionhead{margin-bottom:50px}
