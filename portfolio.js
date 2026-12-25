@@ -46,8 +46,71 @@ dialog.addEventListener('click',e=>{
 const prism=document.querySelector('.prism')
 const motion=document.querySelector('#motion')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+// The backdrop stays in the viewport even when the crystal video scrolls away.
+const wind = (() => {
+  const c=document.querySelector('#wind'),g=c.getContext('2d')
+  let w,h,raf,last=0,time=0
+  function size(){
+    w=innerWidth; h=innerHeight
+    const d=Math.min(devicePixelRatio,1.5)
+    c.width=w*d; c.height=h*d
+    g.setTransform(d,0,0,d,0,0)
+    paint(time)
+  }
+  function paint(time){
+  let t=time*Math.PI/4,S=Math.sin,C=Math.cos
+  g.clearRect(0,0,w,h)
+  for(let side of [-1,1]){
+  g.save()
+  if(side===1){g.translate(w,0);g.scale(-1,1)}
+  let a=side===1?'236,181,113':'105,220,204'
+  let fade=g.createLinearGradient(0,0,w*.3,0)
+  fade.addColorStop(0,'rgba('+a+',.14)');fade.addColorStop(.5,'rgba('+a+',.038)');fade.addColorStop(1,'transparent')
+  g.strokeStyle=fade
+  for(let m=0;m<2;m++){
+  for(let i=0;i<56;i++){
+  let f=i/55,phase=t*side+2*m
+  g.lineWidth=i%9===0?1.1:.55;g.globalAlpha=(1-f*.8)*(m?.64:.93)
+  g.beginPath()
+  for(let k=0;k<=88;k++){
+  let y=k/88,x=.038+.083*S(y*6+phase+f*1.9)+.046*S(10*y-phase+f)+.07*f+.018*m
+  g.lineTo(x*w,(m?1-y:y)*h)
+  }
+  g.stroke()
+  }}
+  g.globalAlpha=1
+  for(let i=0;i<13;i++){
+  g.save();g.translate(w*(.26*(i*.618%1)-.055+.023*S(t+i)),h*((i*.387%1)+.047*C(i+t)))
+  g.rotate(-.58+.31*S(i*42+t));let l=55+125*(i*.713%1)
+  let sh=g.createLinearGradient(0,0,0,l);sh.addColorStop(0,'rgba('+a+',.045)');sh.addColorStop(1,'transparent')
+  g.fillStyle=sh;g.beginPath();g.moveTo(0,0);g.lineTo(l*.29,l*.7);g.lineTo(-l*.14,l*1.4);g.closePath();g.fill();g.restore()
+  }
+  g.restore()
+  }
+  for(let i=0;i<115;i++){
+  let x=(i*.618033%1)*w+48*S(i+t),y=(i*.75488%1)*h+20*C(i*7+t)
+  g.fillStyle=i%4?'#b7fce7':'#ffc477';g.globalAlpha=(.22+.19*S(t*2+i))*(x<w*.45?.6:1)
+  g.beginPath();g.arc(x,y,.45+i%5*.21,0,7);g.fill()
+  }g.globalAlpha=1
+  }
+  function tick(now){
+    if(now-last>=40){
+      time+=Math.min(now-last,100)/1000
+      last=now
+      paint(time)
+    }
+    raf=requestAnimationFrame(tick)
+  }
+  window.addEventListener('resize',size)
+  size()
+  return active=>{
+    cancelAnimationFrame(raf)
+    if(active){last=performance.now();raf=requestAnimationFrame(tick)}
+  }
+})()
 let playing=!reduced.matches,visible=false
 function sync(){
+ wind(playing&&!document.hidden)
  if(playing&&visible&&!document.hidden){
   prism.play().catch(error=>{
    if(error.name==='NotAllowedError'){playing=false;sync()}
