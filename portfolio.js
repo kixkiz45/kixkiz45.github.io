@@ -5,7 +5,7 @@ const galleries=[
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves']],
  ['End It',['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
- ['Passage',['passage','Shared stroke · After Eclipse'],['eye','The Eye · Illustrated story'],['crossing','The first crossing'],['blue','The Eye · Follow the moving light'],['gold','Gold detour · Guide the ring'],['prints','Crescents and Monsoon'],['current','Current · Story scene']],
+ ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
  ['Eden Must Hold',['eden','Title artwork']]
 ]
@@ -17,7 +17,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi-search','eden','blue','gold','passage'].includes(file)?'.png':'.jpg')
+ photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
  dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
