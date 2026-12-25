@@ -14,7 +14,7 @@ const galleries=[
   ['storyd-storyboard','Storyboard'],
   ['storyd-world','World building'],['storyd-approval-final','Approval']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['Eden Must Hold',['eden-studio','Spliced Trooper, Scout and Maul · Eight directions'],['eden','Original title artwork']],
+ ['Eden Must Hold',['eden-studio','Spliced Trooper, Vesper and Dawnwatch · Eight directions'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
 const dialog=document.querySelector('dialog')
