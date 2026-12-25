@@ -10,9 +10,10 @@ const galleries=[
   ['gholdi-os','Gholdi OS · Local knowledge base'],
   ['gholdi-atlas','Gholdi OS · Connections across Ghanaian content']],
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
- ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library'],
+ ['Storyd',['storyd-seed','Story Seed'],['quiet-room','Quiet Room · Interface concept with sample text'],
+  ['storyd-spark','First spark'],['storyd-feature-inspiration','Inspiration Library'],
   ['storyd-storyboard','Storyboard'],['storyd-table','The writers’ table'],
-  ['storyd-world','World building'],['storyd-approval','Approval']],
+  ['storyd-world','World building'],['storyd-inspiration','The reading room'],['storyd-approval','Approval']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['Eden Must Hold',['eden-studio','Spliced Trooper, Scout and Maul · Eight directions'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
