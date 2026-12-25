@@ -1,6 +1,6 @@
-# Project demos
+# Kissinger Kissi · Portfolio
 
-[View both demos](https://kixkiz45.github.io/)
+[Visit the portfolio](https://kixkiz45.github.io/)
 
 The lowercase folders preserve the published links independently of the source repository names. Only public demo assets are hosted here.
 

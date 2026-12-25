@@ -1,20 +1,89 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project demos · Kissinger Kissi</title>
-<style>
-body{margin:0;background:#f8f6ef;color:#18322d;font:18px/1.5 system-ui}
-main{width:min(90%,740px);margin:10vh auto}
-h1{font:normal clamp(44px,8vw,74px) Georgia;margin:14px 0 38px}
-small{font-weight:650;letter-spacing:.1em}
-a{display:block;padding:26px 30px;background:#002d72;color:white;text-decoration:none;border-radius:16px;margin:16px 0}
-a+a{background:linear-gradient(90deg,#123728 5%,#103326bd 70%,#10332659),url(every-stem-teaches-me-demo/glasshouse.png) center 40%/cover}
-strong{font:normal 30px Georgia}
-a:hover,a:focus-visible{outline:3px solid #ba8834;outline-offset:3px}
-p{max-width:425px;margin:10px 0 18px}
-</style>
-<main><small>KISSINGER KISSI</small><h1>Project demos</h1>
-<a href="stridefound-demo/"><strong>StrideFound</strong><p>Explore campus lost and found, file a report and see why two items match.</p>Try the app →</a>
-<a href="every-stem-teaches-me-demo/"><strong>Every Stem Teaches Me</strong><p>Join Martha and Luz in the garden and arrange a bouquet using clues from both of them.</p>Play the opening scene →</a>
-</main></html>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101414">
+<title>Kissinger Kissi — Software Engineer &amp; Creative Technologist</title>
+<meta name="description" content="Kissinger Kissi builds full-stack applications, AI tools and narrative games. Explore his projects, play the demos and learn about his work.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to projects</a>
+<header class="shell">
+<a href="#top" class="brand" aria-label="Kissinger Kissi, home"><img src="mark.svg" alt="" width="39" height="39"></a>
+<nav aria-label="Portfolio"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a></nav>
+<a class="contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section class="hero shell" aria-labelledby="name">
+<div class="intro">
+<div class="eyebrow"><i></i> New York metropolitan area</div>
+<h1 id="name">Kissinger<br><em>Kissi</em><span>.</span></h1>
+<h2>Software engineer &amp; creative technologist</h2>
+<p>I build software for the way people think, work and play. My work spans full-stack development, applied AI and interactive storytelling.</p>
+<div class="buttons"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="https://github.com/kixkiz45" class="github"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2.1v3.3c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub ↗</a></div>
+</div>
+<figure class="sculpture">
+<canvas aria-label="A flowing trefoil knot drawn with fine strands of light"></canvas>
+<figcaption><span>01 &nbsp;/&nbsp; Trefoil study</span><button id="motion" aria-label="Pause animation">Ⅱ</button></figcaption>
+</figure>
+</section>
+<section id="work" class="shell section">
+<div class="sectionhead"><h2>Selected <em>work</em></h2><small>01 / Projects</small></div>
+<div class="projects">
+<article>
+<button class="visual campus" data-gallery="0" title="View StrideFound screenshots">
+<span class="mock"><span class="appname">Stride<span>Found</span></span><span class="ticket"><span class="tickettitle">Black wallet <b>86<small>/100</small></b></span><span>NYC Library · Found September 11</span><span class="meter"></span><span class="caption">Same category, color and location</span></span></span><span class="expand">⤢</span></button>
+<div class="type">Full-stack development &nbsp; / &nbsp; Team project</div>
+<h3>StrideFound</h3>
+<p>How do you tell two black wallets apart? For our Pace University Software Engineering Studio project, I built a matching system that compares five details and shows students why each report ranks where it does.</p>
+<ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li><li>JUnit</li></ul>
+<div class="links"><a href="./stridefound-demo/">Try the demo ↗</a><button data-gallery="0">Screenshots</button><a href="https://github.com/kixkiz45/Stridefound">Code ↗</a></div>
+</article>
+<article>
+<button class="visual" data-gallery="1" aria-label="View Every Stem Teaches Me screenshots"><img src="media/cover.jpg" alt="Martha and Luz smiling over a flower in their garden"><span class="expand">⤢</span></button>
+<div class="type">Game design &nbsp; / &nbsp; Independent project</div>
+<h3>Every Stem Teaches Me</h3>
+<p>My studies in social psychology inspired this story about a grandmother and granddaughter. Over six visits, they arrange flowers, share memories and discover how differently they see the same moment.</p>
+<ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Playwright</li></ul>
+<div class="links"><a href="./every-stem-teaches-me-demo/">Play the demo ↗</a><button data-gallery="1">Screenshots</button><a href="https://github.com/kixkiz45/Every-Stem-Teaches-Me-Demo">Demo code ↗</a></div>
+</article>
+</div>
+<h3 class="more">More projects</h3><div class="projects more-grid">
+<article><div class="story-preview"><b>Storyd</b><span>Continuity review · Sample</span><p>“She opened the letter on <del>Friday.</del> <ins>Sunday.</ins>”</p><div>The postmark is Saturday. Check the timeline before accepting this edit.</div></div><div class="type">AI-assisted manuscript review</div><h3>Storyd</h3><p>I built a workflow in which seven specialist agents review a manuscript. Authors compare proposed edits with the current text and decide what to accept. If the passage changes mid-review, the system blocks outdated edits while preserving proposals for untouched sections.</p></article>
+<article><button class="visual extra" data-gallery="2" aria-label="Enlarge Fieldar preview"><img loading="lazy" src="media/fieldar.jpg" alt="Fieldar’s new investigation workspace"><span class="expand">⤢</span></button><div class="type">Research and predictive modeling</div><h3>Fieldar</h3><p>I built Fieldar to test product ideas against public data. In one study, I used historical food prices in Kenya to test forecasts. Fieldar separates the accuracy of a prediction from questions that still need field research, like whether a household actually saves money.</p></article>
+<article><button class="visual extra" data-gallery="3" aria-label="Enlarge Gholdi preview"><img loading="lazy" src="media/gholdi.png" alt="Gholdi AI assistant for GhanaMoves"><span class="expand">⤢</span></button><div class="type">Content discovery for GhanaMoves</div><h3>Gholdi</h3><p>I helped fine-tune a compact Qwen model to surface culturally relevant content for Ghanaians around the world. My work connects editorial feedback, human review and the software people use to discover stories.</p></article>
+<article><button class="visual extra" data-gallery="4" aria-label="Enlarge End It preview"><img loading="lazy" src="media/endit.jpg" alt="End It prototype map with historical sample estimates, not current alerts"><span class="expand">⤢</span></button><div class="type">Mapping and community reporting · Prototype</div><h3>End It</h3><p>I developed a mobile-first early warning prototype for communities affected by armed violence in West Africa. It combines a MapLibre map, GeoJSON data, a queue for reviewing community reports, and Telegram and SMS alerts.</p></article></div>
+</section>
+<section id="about" class="shell section">
+<div class="sectionhead"><h2>About <em>me</em></h2><small>02 / Background</small></div>
+<div class="split"><h3>What does this look like from the other person’s point of view?</h3>
+<div><p>I studied psychology at the University at Albany. That question followed me into music production, where I worked with artists from the first idea through release. It still guides how I design software.</p>
+<p>When I switched careers, I found that I enjoyed testing a system as much as building it. I like finding the case that breaks an assumption, figuring out why it happened and writing a test that catches it next time.</p>
+<p>I’m pursuing my master’s in Software Development and Engineering at Pace University. My research interests include how language models lose track of context and how to measure whether a change makes them more reliable.</p></div></div>
+</section>
+<section id="experience" class="shell section">
+<div class="sectionhead"><h2>Experience</h2><small>03 / Practice</small></div>
+<div class="split"><h3>Work</h3><div>
+<div class="entry"><h4>GhanaMoves</h4><small>Technical project manager</small><p>I translate community needs into product requirements, build React and TypeScript features and coordinate testing.</p></div>
+<div class="entry"><h4>Appsake</h4><small>Co-founder</small><p>I turn feedback into software requirements and oversee quality assurance and delivery across applications.</p></div>
+<div class="entry"><h4>Uber AI Solutions</h4><small>AI data evaluation</small><p>I’ve worked on data classification and annotation for generative AI training and evaluation.</p></div>
+</div></div>
+<div class="split"><h3>Education</h3><div>
+<div class="entry"><h4>Pace University</h4><p>M.S. in Software Development and Engineering · In progress</p></div>
+<div class="entry"><h4>University of Texas at Austin</h4><p>Advanced Certificate in Full-Stack Software Development · 2025</p></div>
+<div class="entry"><h4>University at Albany, SUNY</h4><p>B.A. in Psychology · 2018</p></div>
+</div></div>
+</section>
+</main>
+<footer id="contact"><div class="shell">
+<small>04 / Contact</small><h2>Let’s <em>connect.</em></h2>
+<p>Have a project in mind or want to talk about AI, software or game design?</p>
+<div class="buttons"><a class="primary" href="https://www.linkedin.com/in/kissingerkissi/">Message me on LinkedIn ↗</a><a href="https://github.com/kixkiz45">GitHub ↗</a></div>
+<div class="bottom"><span>© Kissinger Kissi</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="gallery-title"><div class="bar"><h3 id="gallery-title"></h3><button id="close" aria-label="Close screenshots">×</button></div><img id="preview" alt=""><div class="bar"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
+</body></html>
