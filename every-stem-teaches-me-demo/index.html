@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The chipped cup · Every Stem Teaches Me</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#173b29;color:#213e2d;font:17px/1.5 system-ui}
+main{min-height:100svh;display:grid;align-items:center;padding:5vw;background:linear-gradient(90deg,#102a2199,transparent),url(glasshouse.png) 66% center/cover}
+article{background:#fff9e9fa;padding:clamp(22px,4vw,52px);width:min(535px,100%);border-radius:26px;box-shadow:0 12px 55px #14271666}
+small{font:bold 12px system-ui;text-transform:uppercase;letter-spacing:1.5px;color:#86512c}
+h1{outline:none;font:normal clamp(34px,4vw,49px)/1 Georgia;margin:16px 0;letter-spacing:-1px}
+p{margin:16px 0}
+b{color:#89431e}
+button{font:600 16px system-ui;background:#21563e;color:white;border:none;border-radius:24px;cursor:pointer;padding:13px 19px;margin:5px 4px 0 0}
+button:hover,button[aria-pressed=true]{background:#ffd681;color:#173b29}
+button:focus-visible{outline:3px solid #ac471d;outline-offset:3px}
+.row{display:flex;gap:7px;margin:12px 0}
+.row button{flex:1;min-width:0;background:#f1e8ce;color:#183623;padding:5px 0 9px;border-radius:14px;font-size:14px}
+.row button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #966023;background:#ffdfa0}
+canvas{width:100%;display:block}
+#status{min-height:25px;font-size:15px}
+@media(max-width:700px){main{padding-top:31vh;background-size:100% 100%,auto 54vh;background-position:top,70% top;background-repeat:no-repeat}}
+</style>
+<main><article>
+<small>Every Stem Teaches Me · Demo</small>
+<h1 tabindex="-1">The chipped cup</h1>
+<div id="scene"></div>
+</article></main>
+<script src="flowers.js"></script>
+<script>
+const data={still:true}
+const scene=document.querySelector('#scene')
+const names={C:'Cosmos',D:'Daisy',S:'Sunflower'}
+function show(content){
+ scene.innerHTML=content
+ document.querySelector('h1').focus({preventScroll:true})
+}
+function introduction(){
+ show(`<p><b>Martha</b><br>“I found the cup you learned to drink from. You kept turning the chipped side away from me, even when you were three.”</p>
+ <p><b>Luz</b><br>“You saved that? I thought you only kept the perfect ones.”</p>
+ <p>What should we do with the cup?</p>
+ <button onclick="puzzle(false)">Put it in the window</button>
+ <button onclick="puzzle(true)">Give it a new handle</button>`)
+}
+function puzzle(handle){
+ const edge=handle?'S':'D', neighbor=handle?'D':'C'
+ let order=handle?['C','S','D']:['S','D','C'], chosen=null
+ show(`<p>Arrange three flowers for the cup.</p>
+ <b>Martha</b> · Put the ${names[edge].toLowerCase()} at either end.<br>
+ <b>Luz</b> · Put the ${names[neighbor].toLowerCase()} beside it.
+ <div class="row"></div><div id="status" role="status">Select two flowers to swap them.</div>
+ <button id="tie">Tie the bouquet</button><button id="hint">Hint</button>`)
+ const message=document.querySelector('#status')
+ const row=document.querySelector('.row')
+ function draw(){
+  row.innerHTML=order.map(id=>'<button aria-pressed="false">'+flower(id)+names[id]+'</button>').join('')
+  row.querySelectorAll('canvas').forEach(c=>renderPlant(c,0))
+  Array.from(row.children).forEach((button,i)=>button.onclick=()=>{
+   if(chosen===null){
+    chosen=i
+    button.setAttribute('aria-pressed','true')
+    message.textContent=names[order[i]]+' selected. Pick another flower.'
+   }else{
+    ;[order[i],order[chosen]]=[order[chosen],order[i]]
+    chosen=null
+    draw()
+    row.children[i].focus()
+    message.textContent=order.map(id=>names[id]).join(', ')
+   }
+  })
+ }
+ draw()
+ document.querySelector('#hint').onclick=()=>message.textContent='Try the '+names[neighbor].toLowerCase()+' in the middle.'
+ document.querySelector('#tie').onclick=()=>{
+  if(order[1]!==neighbor){message.textContent='Check the middle flower. Both clues need to fit.';return}
+  show(`<small>First visit complete</small><div class="row">${order.map(id=>'<div>'+flower(id)+'</div>').join('')}</div>
+  <p><b>Martha</b><br>“${handle?'Your wire handle tilts a little. So does every handle I ever made.':'I still see the chip. I like the way the afternoon comes through it.'}”</p>
+  <p>What ordinary thing would you keep if you moved tomorrow?</p>
+  <button onclick="introduction()">Try another choice</button>`)
+  scene.querySelectorAll('canvas').forEach(c=>renderPlant(c,0))
+ }
+}
+introduction()
+</script>
+</html>
