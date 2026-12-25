@@ -19,7 +19,6 @@ nav{gap:40px;color:#d6dddb}
 .intro{z-index:1}
 .eyebrow,.type,.sectionhead small,footer small,figcaption,.entry small{font:500 11px/1.5 "SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:1.5px}
 .eyebrow{gap:12px;color:var(--mint)}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px #9ce8cf14}
 h1,h2,h3,h4,p,figure{margin:0}
 h1{font-size:clamp(74px,9.25vw,137px);letter-spacing:-.085em;line-height:.89;font-weight:500;margin:36px 0 33px -.052em}
 em{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.055em}
@@ -124,3 +123,6 @@ dialog:has(img[src$="storyd-table.webp"]){max-width:min(94vw,1080px)}
 .woven{width:clamp(96px,13vw,180px);aspect-ratio:1;position:relative}
 .more-grid article>.links{margin-top:auto;padding-top:22px}
 @media(max-width:390px){.about-title h2{font-size:39px}}
+.headshot{display:block;border-radius:50%;width:clamp(68px,6.4vw,90px);height:auto;outline:1px solid #9ce8cf70;outline-offset:4px;margin:4px 12px 4px 4px}
+.intro h1{margin-top:26px}
+@media(max-width:480px){.eyebrow{gap:8px;letter-spacing:1px}.headshot{width:62px}.hero{padding-top:34px}}
