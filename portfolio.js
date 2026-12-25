@@ -7,7 +7,7 @@ const galleries=[
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden','Title artwork']]
+ ['Eden Must Hold',['eden','Title artwork'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-scene','In-game combat · Animated characters in a shared scene']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -17,7 +17,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
+ photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi-search','eden','eden-archer','passage'].includes(file)?'.png':'.jpg')
  dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
