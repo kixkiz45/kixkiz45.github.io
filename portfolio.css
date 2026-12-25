@@ -43,7 +43,7 @@ figcaption{position:absolute;bottom:1%;right:5%;gap:14px;color:#a8b7b2;font-size
 .sectionhead small,.type,.entry small,footer small{color:var(--mint)}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:60px 3.6vw}
 article{display:flex;flex-direction:column;min-width:0}
-.visual,.story-preview{width:100%;aspect-ratio:1.6;overflow:hidden;border-radius:17px;position:relative;display:grid;place-items:center}
+.visual{width:100%;aspect-ratio:1.6;overflow:hidden;border-radius:17px;position:relative;display:grid;place-items:center}
 .visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
 .visual img,.mock{transition:transform .45s ease}
 .visual:hover img,.visual:hover .mock{transform:scale(1.045)}
@@ -67,16 +67,13 @@ article>p{margin:15px 0 22px;max-width:58ch}
 .links a:first-child{color:var(--mint)}
 .links>*{border-bottom:1px solid #67746f;padding-bottom:3px}
 .more{margin:86px 0 34px}
-.more-grid .visual,.story-preview{aspect-ratio:1.75}
+.more-grid .visual{aspect-ratio:1.75}
 .more-grid .visual img{object-position:top}
 .more-grid .visual img[src$=png]{object-fit:contain;background:#021c34}
 .more-grid h3{font-size:32px}.more-grid article>p{margin-bottom:0}
-.story-preview{background:#f3f0e5;color:#343728;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:8%;container-type:inline-size}
-.story-preview b{font:italic 8cqw Georgia;letter-spacing:-.05em}
-.story-preview span{font:3cqw monospace;text-transform:uppercase;letter-spacing:.11em;margin:4cqw 0}
-.story-preview p{font:5.6cqw/1.3 Georgia;color:#30392e}
-.story-preview del{background:#f4c9b7}.story-preview ins{background:#b9dcad;text-decoration:none}
-.story-preview div{font-size:3.5cqw;margin-top:4cqw;color:#515746}
+.more-grid .story-art img{object-position:center 58%}
+.art-count{position:absolute;left:16px;bottom:14px;background:#101414d9;border:1px solid #ffffff45;color:#fff5d4;border-radius:20px;padding:6px 13px;font:12px monospace}
+dialog:has(img[src*="storyd-"]){max-width:min(94vw,72svh)}
 .split{display:grid;grid-template-columns:42% 1fr;gap:8%}
 .split h3{font:italic clamp(32px,3.2vw,47px)/1.22 Georgia;letter-spacing:-.035em}
 .split p+p{margin-top:20px}

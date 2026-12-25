@@ -3,7 +3,8 @@ const galleries=[
  ['Every Stem Teaches Me',['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
  ['Fieldar',['fieldar','Start an investigation']],
  ['Gholdi',['gholdi','GhanaMoves AI assistant']],
- ['End It',['endit','Historical prototype screen · Not a live alert map']]
+ ['End It',['endit','Historical prototype screen · Not a live alert map']],
+ ['Storyd',['storyd-spark','The first spark'],['storyd-inspiration','The inspiration library'],['storyd-council','The creative council'],['storyd-world','A world takes shape']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -13,7 +14,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file==='gholdi'?'.png':'.jpg')
+ photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':file==='gholdi'?'.png':'.jpg')
  photo.alt=caption
  document.querySelector('#caption').textContent=(count>1?(index+1)+' / '+count+' · ':'')+caption
  prev.style.visibility=next.style.visibility=count>1?'visible':'hidden'
