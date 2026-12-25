@@ -163,3 +163,12 @@ dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
 #co-op-city .parking-stage iframe{height:clamp(665px,86svh,925px)}
 }
 #co-op-city .links .primary{color:#101414;border:0}
+
+/* Match the detail in each work summary to the available column width. */
+#work-roles .entry{container-type:inline-size}
+#work-roles p{font-size:16px;max-width:560px}
+#work-roles p .medium{display:none}
+@container (width < 395px){
+  #work-roles p .full{display:none}
+  #work-roles p .medium{display:inline}
+}
