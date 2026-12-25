@@ -1,0 +1,81 @@
+{
+ "kind": "fixture_index",
+ "contract_version": "1.0.0",
+ "engine_version": "coopsim-1.0.0",
+ "namespace": "synthetic",
+ "label": "SYNTHETIC EXAMPLE - simulated cars and counts, not real parking data",
+ "scenarios": [
+  {
+   "scenario_id": "sim01-normal-weekday",
+   "sim_ref": "SIM-01",
+   "name": "Normal weekday",
+   "file": "scenarios/sim01-normal-weekday.json",
+   "seed": 20261110,
+   "event_digest": "sha256:c908bb92cfa777c1f8ce7ca9b120c48f32a00993bc6e834735a0a6b58a71652c"
+  },
+  {
+   "scenario_id": "sim02-garage-interruption",
+   "sim_ref": "SIM-02",
+   "name": "Hypothetical garage interruption",
+   "file": "scenarios/sim02-garage-interruption.json",
+   "seed": 20261111,
+   "event_digest": "sha256:879315385d28d9f340717c53ab93c458c8ce0b5ab9d2aea3fbdc762dd98ab363"
+  },
+  {
+   "scenario_id": "sim03-loop-full",
+   "sim_ref": "SIM-03",
+   "name": "All sides full",
+   "file": "scenarios/sim03-loop-full.json",
+   "seed": 20261112,
+   "event_digest": "sha256:0e2bd52d9725527f28861a3f3be3c4349b458c62edca01225d89574000be002f"
+  },
+  {
+   "scenario_id": "sim04-observer-blocked",
+   "sim_ref": "SIM-04",
+   "name": "Observer blocked or late",
+   "file": "scenarios/sim04-observer-blocked.json",
+   "seed": 20261113,
+   "event_digest": "sha256:377ac9678dadd9718bb18e9e2a635ec3e8863ecc16eb4ac1b8c3de5aa9b4824d"
+  },
+  {
+   "scenario_id": "sim05-now-vs-arrival",
+   "sim_ref": "SIM-05",
+   "name": "Best now is not best at arrival",
+   "file": "scenarios/sim05-now-vs-arrival.json",
+   "seed": 20261114,
+   "event_digest": "sha256:73fc61170855672024bd7b5ab5d8d55543526b482fbd37a6659764ab4fce3fe1"
+  },
+  {
+   "scenario_id": "sim06-herding",
+   "sim_ref": "SIM-06",
+   "name": "Many drivers follow one recommendation",
+   "file": "scenarios/sim06-herding.json",
+   "seed": 20261115,
+   "event_digest": "sha256:d19609b911b073601fc444e38230254fece551af9516dcc5c0ba871972d2cae7"
+  },
+  {
+   "scenario_id": "sim07-irregular-replay",
+   "sim_ref": "SIM-07",
+   "name": "Irregular capacity and messy feed",
+   "file": "scenarios/sim07-irregular-replay.json",
+   "seed": 20261116,
+   "event_digest": "sha256:4494dd3102a83bd8e1676e98e0f4b8ca0dec79391101709ae351f3bf33cc11df"
+  },
+  {
+   "scenario_id": "sim08-street-cleaning",
+   "sim_ref": "SIM-08",
+   "name": "Street-cleaning Wednesday",
+   "file": "scenarios/sim08-street-cleaning.json",
+   "seed": 20261118,
+   "event_digest": "sha256:136fe8f9c8a8bffeba74a2529c15ccc618c6237f13de7b3d3478288cb5a15ca3"
+  },
+  {
+   "scenario_id": "sim09-holiday",
+   "sim_ref": "SIM-09",
+   "name": "Holiday Wednesday (Veterans Day)",
+   "file": "scenarios/sim09-holiday.json",
+   "seed": 20261119,
+   "event_digest": "sha256:397287048475385303ebe3937e55ab088d05f46c6c094f374022b6df9bc01ef5"
+  }
+ ]
+}

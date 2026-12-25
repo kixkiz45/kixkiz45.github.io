@@ -7,7 +7,8 @@ const galleries=[
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']]
+ ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
+ ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
