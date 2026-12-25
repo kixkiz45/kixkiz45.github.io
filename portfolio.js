@@ -10,7 +10,7 @@ const galleries=[
   ['gholdi-os','Gholdi OS · Local knowledge base'],
   ['gholdi-atlas','Gholdi OS · Connections across Ghanaian content']],
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
- ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library'],
+ ['Storyd',['storyd-seed','Story Seed'],['cutroom','Cut Room · Workspace preview with sample scenes'],['storyd-feature-inspiration','Inspiration Library'],
   ['storyd-storyboard','Storyboard'],['storyd-table','The writers’ table'],
   ['storyd-world','World building'],['storyd-approval','Approval']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
