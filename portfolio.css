@@ -33,7 +33,7 @@ p{color:var(--quiet);font-size:17px;line-height:1.65}
 .primary:hover{background:#c0f9e7;color:#101414;transform:translateY(-2px)}
 .github{gap:10px}
 .sculpture{position:relative;aspect-ratio:1;width:110%;margin-left:-5%;background:radial-gradient(ellipse,#1b312c80,transparent 67%)}
-canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+.sculpture .prism{display:block;width:100%;height:100%;position:absolute;inset:0;mask-image:radial-gradient(ellipse,#000 88%,transparent 100%)}
 figcaption{position:absolute;bottom:1%;right:5%;gap:14px;color:#a8b7b2;font-size:10px}
 #motion,.bar button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #596560;border-radius:50%;font-size:14px}
 .section{padding:70px 0 96px;border-top:1px solid var(--rule)}
