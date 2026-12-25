@@ -125,12 +125,9 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .headshot{display:block;border-radius:50%;width:clamp(68px,6.4vw,90px);height:auto;outline:1px solid #9ce8cf70;outline-offset:4px;margin:4px 12px 4px 4px}
 .intro h1{margin-top:26px}
 @media(max-width:480px){.eyebrow{gap:8px;letter-spacing:1px}.headshot{width:62px}.hero{padding-top:34px}}
-.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4%;align-items:start;padding:0 4%;background:linear-gradient(140deg,#132c3b,#274454 60%,#987955)}
-.triptych>span:not(.expand){width:100%;position:relative;align-self:start;margin-top:24%;border:2px solid #ffffff90;border-radius:6px;overflow:hidden;box-shadow:0 12px 24px #0006}
-.triptych>span:nth-child(2){margin-top:9%}
-.more-grid .triptych img{position:static;display:block;width:100%;height:auto;object-fit:contain}
-.triptych>span:nth-child(2) img{transform:translateY(-17.95%)}
-.triptych .expand{z-index:1}
+.more-grid .showcase .ghana-pair{aspect-ratio:2.45;display:flex;padding:0;background:#efdacb}
+.more-grid .ghana-pair img{position:static;flex:none;width:69%;height:100%;object-fit:contain;object-position:center;transform:none}
+.more-grid .ghana-pair img:nth-child(2){width:31%;object-fit:cover;object-position:50% 22%}
 dialog.long-page .preview-window{overflow:auto;max-height:67svh;overscroll-behavior:contain}
 dialog.long-page img{max-height:none}
 
@@ -150,14 +147,12 @@ dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
 .showcase>p{max-width:78ch}
 .showcase>.tags{grid-column:2;grid-row:2;justify-content:end;margin:0}
 .more-grid .showcase>.links{grid-column:2;grid-row:3;justify-content:end;padding-top:0;margin:0}
-.showcase .triptych,.parking-stage{grid-column:1/-1;margin-top:26px;min-width:0}
-.more-grid .showcase .triptych{aspect-ratio:2.45}
+.showcase .ghana-pair,.parking-stage{grid-column:1/-1;margin-top:26px;min-width:0}
 .parking-stage{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#152020;display:flex;flex-direction:column}
 .parking-stage iframe{width:100%;border:0;height:clamp(630px,79svh,890px);background:white}
 @media(max-width:980px){
 .projects .showcase{display:flex;align-items:stretch}
 .showcase>.tags,.more-grid .showcase>.links{justify-content:start;margin-top:17px}
-.more-grid .showcase .triptych{aspect-ratio:1.6}
 .parking-stage iframe{height:76svh}
 }
 #co-op-city .parking-stage{grid-row:3;margin:14px 0 6px}
