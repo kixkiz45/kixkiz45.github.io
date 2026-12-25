@@ -1,12 +1,12 @@
 const galleries=[
  ['StrideFound',['login','Sign in with a sample account'],['home','Choose a task'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
  ['Every Stem Teaches Me',['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
- ['Fieldar',['fieldar','Start an investigation'],['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
+ ['Fieldar',['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.'],['fieldar','Start an investigation']],
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves']],
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
+ ['GhanaMoves.com',['gm-tech','Tech Space'],['gm-home-current','Homepage'],['gm-news','News']],
  ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
@@ -152,33 +152,3 @@ reduced.addEventListener('change',()=>{enabled=!reduced.matches;syncReel()})
 new IntersectionObserver(([e])=>{reelVisible=e.isIntersecting;syncReel()}).observe(reel)
 new MutationObserver(syncReel).observe(dialog,{attributes:true,attributeFilter:['open']})
 document.addEventListener('visibilitychange',syncReel)
-
-const studies=document.querySelector('.study-player')
-const studyButton=studies.querySelector('.visual')
-const studyImage=studyButton.querySelector('img')
-const studyToggle=document.querySelector('#study-toggle')
-const studyNames=['Kenya forecast','Austin planner','NYC results']
-let studyIndex=0,studyTimer,studyVisible=false,rotateStudies=!reduced.matches
-function syncStudies(){
- clearTimeout(studyTimer)
- studyToggle.textContent=rotateStudies?'Pause':'Play'
- if(!rotateStudies || !studyVisible || document.hidden || dialog.open || document.activeElement===studyButton)return
- studyTimer=setTimeout(()=>{
-  studyIndex=(studyIndex+1)%3
-  const [file,caption]=galleries[2][studyIndex+2]
-  studyImage.src='media/'+file+'.jpg'
-  studyImage.alt=caption
-  studyButton.dataset.start=studyIndex+1
-  studyButton.setAttribute('aria-label','Enlarge '+studyNames[studyIndex])
-  studies.querySelector('span').textContent='0'+(studyIndex+1)+' / 03 · '+studyNames[studyIndex]
-  syncStudies()
- },6500)
-}
-studyToggle.onclick=()=>{rotateStudies=!rotateStudies;syncStudies()}
-studyButton.onfocus=syncStudies
-studyButton.onblur=()=>requestAnimationFrame(syncStudies)
-reduced.addEventListener('change',()=>{rotateStudies=!reduced.matches;syncStudies()})
-document.addEventListener('visibilitychange',syncStudies)
-new MutationObserver(syncStudies).observe(dialog,{attributes:true,attributeFilter:['open']})
-new IntersectionObserver(([e])=>{studyVisible=e.intersectionRatio>=.35;syncStudies()},{threshold:[0,.35]}).observe(studies)
-syncStudies()
