@@ -1,0 +1,38 @@
+.shortreach{display:none}
+.role-date{display:block;margin-top:5px;color:#d2d9da;font:14px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:0;text-transform:none}
+.resume{border-bottom:1px solid #92b8b0}
+.feature .proof,#switcher .proof{display:inline-flex;align-items:center;gap:9px;margin:13px 0 0;padding:5px 0;color:#fff;font-size:15px;line-height:1.3;font-weight:550;border-bottom:1px solid #c8dcff88}
+.proof span,.evidence small{color:var(--mint)}
+.proof:hover{border-color:white}
+dialog.evidence{padding:clamp(20px,4vw,40px);max-width:590px;background:#14201e}
+.evidence h3{font-size:30px;line-height:1.2;margin:20px 0 14px}
+.evidence p{margin-bottom:14px;color:#d6e1de}
+.evidence .bar button{font-size:26px;padding:0 8px}
+.evidence a{color:var(--mint)}
+#work-roles small{letter-spacing:1px}
+#work-roles .entry p{max-width:60ch}
+#work-roles .entry{align-content:start}
+#work-roles .entry .company-mark{top:23px}
+@media(max-width:760px){
+ header nav{display:flex;gap:14px}header nav a:last-child{display:inline}
+ header .contact{gap:4px}header .contact .reach{display:none}header .shortreach{display:inline}
+ .intro .buttons{gap:16px}
+ .intro .buttons .primary{gap:6px;padding-inline:14px}
+ .sculpture{max-width:268px}
+ .intro .github{gap:4px}
+ .section{padding-block:42px}
+}
+@media(max-width:420px){
+ header nav{gap:10px;font-size:13px}header .contact{font-size:13px;padding:6px 8px}
+ .intro .buttons{font-size:13px;gap:12px}
+ .intro .github svg{display:none}
+}
+@media(max-width:355px){header nav a:last-child{display:none}}
+
+#switcher .copy{background:linear-gradient(135deg,#192d2a,#111a19 82%);color:var(--paper);box-shadow:inset 0 0 0 1px #9ce8cf26}
+#switcher .copy .type,#switcher .copy .links>*,#switcher .copy .proof{color:var(--mint);border-color:#9ce8cf66}
+#switcher .copy p{color:#d1ddda}
+#switcher .copy .tags li{color:#c5dbd5;border-color:#9ce8cf40}
+#switcher .copy .links>*:hover,#switcher .copy .proof:hover{color:white;border-color:var(--mint)}
+#co-op-city .parking-stage iframe{background:#111a19}
+#co-op-city .parking-stage{border:1px solid #9ce8cf26;background:#111a19;border-radius:18px;color-scheme:dark}
