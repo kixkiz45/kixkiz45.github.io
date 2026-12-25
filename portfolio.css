@@ -129,7 +129,7 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .triptych>span:not(.expand){width:100%;position:relative;align-self:start;margin-top:24%;border:2px solid #ffffff90;border-radius:6px;overflow:hidden;box-shadow:0 12px 24px #0006}
 .triptych>span:nth-child(2){margin-top:9%}
 .more-grid .triptych img{position:static;display:block;width:100%;height:auto;object-fit:contain}
-.triptych:hover img{transform:translateY(-1.5%)}
+.triptych>span:nth-child(2) img{transform:translateY(-17.95%)}
 .triptych .expand{z-index:1}
 dialog.long-page .preview-window{overflow:auto;max-height:67svh;overscroll-behavior:contain}
 dialog.long-page img{max-height:none}

@@ -6,7 +6,7 @@ const galleries=[
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['GhanaMoves.com',['gm-entertainment','Entertainment'],['gm-home-board','Homepage · Notice Board'],['gm-news','News']],
+ ['GhanaMoves.com',['gm-entertainment-wide','Entertainment'],['gm-home-wide','Homepage'],['gm-news-wide','News']],
  ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
