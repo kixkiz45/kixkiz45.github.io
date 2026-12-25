@@ -136,9 +136,6 @@ dialog.long-page img{max-height:none}
 
 .visual:is([data-gallery="3"],[data-gallery="8"]){aspect-ratio:2}
 .visual:is([data-gallery="3"],[data-gallery="8"]):hover img{transform:none}
-.projects article:last-child:nth-child(odd){grid-column:1/-1}
-.projects article:last-child:nth-child(odd) .triptych{aspect-ratio:2.6}
-@media(max-width:760px){.projects article:last-child:nth-child(odd) .triptych{aspect-ratio:1.6}}
 .eden-player{position:relative}
 .eden-player .visual[data-gallery="8"]{aspect-ratio:720/390;background:#050e1a}
 .eden-player video{display:block;width:100%;height:100%;object-fit:contain}
@@ -146,3 +143,25 @@ dialog.long-page img{max-height:none}
 .more-grid .visual[data-gallery="2"]{aspect-ratio:960/670;background:#f7f8f3}
 .more-grid .visual[data-gallery="2"] img{object-fit:contain;object-position:center;transform:none}
 dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
+
+.projects .showcase{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:36px;align-items:center}
+.showcase>.type,.showcase>h3,.showcase>p{grid-column:1}
+.showcase>.type{margin-top:0}
+.showcase>p{max-width:78ch}
+.showcase>.tags{grid-column:2;grid-row:2;justify-content:end;margin:0}
+.more-grid .showcase>.links{grid-column:2;grid-row:3;justify-content:end;padding-top:0;margin:0}
+.showcase .triptych,.parking-stage{grid-column:1/-1;margin-top:26px;min-width:0}
+.more-grid .showcase .triptych{aspect-ratio:2.45}
+.parking-stage{border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#152020;display:flex;flex-direction:column}
+.parking-bar{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px;font-size:14px}
+.parking-bar button{color:var(--mint);white-space:nowrap;padding:6px}
+.parking-stage iframe{width:100%;border:0;height:clamp(630px,79svh,890px);background:white}
+.parking-stage:fullscreen{border-radius:0;border:none}
+.parking-stage:fullscreen iframe{flex:1}
+@media(max-width:980px){
+.projects .showcase{display:flex;align-items:stretch}
+.showcase>.tags,.more-grid .showcase>.links{justify-content:start;margin-top:17px}
+.more-grid .showcase .triptych{aspect-ratio:1.6}
+.parking-bar{padding:9px;font-size:12px}
+.parking-stage iframe{height:76svh}
+}

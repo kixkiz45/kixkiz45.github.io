@@ -7,7 +7,7 @@
 <title>Kissinger Kissi — Software Engineer &amp; Creative Technologist</title>
 <meta name="description" content="Kissinger Kissi builds full-stack applications, AI tools and narrative games. Explore his projects, play the demos and learn about his work.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="portfolio.css?v=18">
+<link rel="stylesheet" href="portfolio.css?v=19">
 <script defer src="portfolio.js?v=24"></script>
 </head>
 <body id="top">
@@ -48,11 +48,15 @@
 <article id="end-it"><button class="visual extra" data-gallery="4" aria-label="Enlarge End It preview"><img loading="lazy" src="media/endit-nigeria.jpg" alt="End It prototype map with historical sample estimates, not current alerts"><span class="expand">⤢</span></button><div class="type">Mapping and community reporting · Prototype</div><h3>End It</h3><p>I built a geospatial early warning platform for West Africa. The interactive map lets visitors explore 836 historical records in English or Hausa, filter reports and compare archived risk estimates. The demo sends no alerts.</p><ul class="tags"><li>Python</li><li>MapLibre</li><li>GeoJSON</li></ul><div class="links"><a href="./end-it-demo/">Explore the map ↗</a><button data-gallery="4">Map views</button><a href="https://github.com/kixkiz45/End-It">Code ↗</a></div></article>
 </div>
 <h3 class="more">More projects</h3><div class="projects more-grid">
-<article id="co-op-city"><a class="visual extra" href="./co-op-city-parking/" aria-label="Launch Co-op City Parking in your browser"><img loading="lazy" src="media/parking.jpg" alt="3D parking simulation on Einstein Loop"><span class="expand" aria-hidden="true">↗</span></a>
+<article id="co-op-city" class="showcase">
 <div class="type">Geospatial engineering · Simulation</div><h3><a href="./co-op-city-parking/">Co-op City Parking</a></h3>
 <p>An open parking spot can disappear before I even reach the block. I built Co-op City Parking to help drivers decide where to look when they arrive. The planner combines OpenStreetMap data with simulated traffic to recommend a stretch of Einstein Loop based on arrival time, destination and walking distance.</p>
 <ul class="tags"><li>React</li><li>TypeScript</li><li>Three.js</li><li>Python</li></ul>
-<div class="links"><a href="./co-op-city-parking/">Launch live simulation ↗</a><a href="https://github.com/kixkiz45/Co-op-city-parking-app">Code ↗</a></div></article>
+<div class="links"><a href="./co-op-city-parking/">Open full page ↗</a><a href="https://github.com/kixkiz45/Co-op-city-parking-app">Code ↗</a></div>
+<div class="parking-stage">
+<div class="parking-bar"><span>Interactive demo · Simulated traffic</span><button type="button" id="expand-parking">Full screen ⛶</button></div>
+<iframe title="Co-op City Parking interactive street parking simulator" src="./co-op-city-parking/" loading="lazy" allowfullscreen></iframe>
+</div></article>
 <article><button class="visual extra story-art" data-gallery="5" aria-label="Storyd &nbsp; / &nbsp; 01–02 — Explore the feature artwork"><img loading="lazy" src="media/storyd-seed.webp" alt="Two creators explore an idea as a colorful world emerges from an open book"><span class="art-count">Storyd &nbsp; / &nbsp; 01–02</span><span class="expand">⤢</span></button><div class="type">Enterprise production platform · Applied AI</div><h3>Storyd</h3><p>I’m building Storyd to support multiple productions in parallel. I research training methods for LLM agents and use controlled experiments and regression tests to evaluate instruction following, context retrieval and error recovery.</p></article>
 <article id="fieldar"><button class="visual extra" data-gallery="2" aria-label="View Fieldar workspace and research results"><img loading="lazy" src="media/fieldar.jpg" alt="Fieldar’s new investigation workspace"><span class="expand">⤢</span></button><div class="type">Applied AI · Research & prediction</div><h3>Fieldar</h3><p>I built Fieldar to test product ideas with public data. I evaluated forecasts for Kenyan food prices, Austin service requests and New York City property filings.</p>
 <ul class="tags"><li>Applied AI</li><li>Predictive modeling</li><li>Field research</li></ul></article>
@@ -84,11 +88,11 @@
 <p>I collaborated with a pediatric occupational therapist to design a game that helps children practice hand–eye coordination and fine motor skills.</p>
 <div class="links"><button data-gallery="6">View two previews ↗</button></div>
 </article>
-<article>
-<button class="visual triptych" data-gallery="7" aria-label="View three full GhanaMoves pages"><span><img loading="lazy" src="media/gm-tech.jpg" alt="GhanaMoves Tech Space"></span><span><img loading="lazy" src="media/gm-home-current.jpg" alt="GhanaMoves homepage"></span><span><img loading="lazy" src="media/gm-news.jpg" alt="GhanaMoves news section"></span><span class="expand">⤢</span></button>
+<article class="showcase" id="ghanamoves-project">
 <div class="type">Community platform · React and TypeScript</div><h3>GhanaMoves.com</h3>
 <p>GhanaMoves connects Ghanaians worldwide with local businesses, community news and events. I build features in React and TypeScript and coordinate testing and releases.</p>
 <div class="links"><a href="https://ghanamoves.com/tech">Tech Space ↗</a><a href="https://ghanamoves.com/">Homepage ↗</a><a href="https://ghanamoves.com/news">News ↗</a></div>
+<button class="visual triptych" data-gallery="7" aria-label="View three full GhanaMoves pages"><span><img loading="lazy" src="media/gm-tech.jpg" alt="GhanaMoves Tech Space"></span><span><img loading="lazy" src="media/gm-home-current.jpg" alt="GhanaMoves homepage"></span><span><img loading="lazy" src="media/gm-news.jpg" alt="GhanaMoves news section"></span><span class="expand">⤢</span></button>
 </article></div>
 </section>
 <section id="about" class="shell section">
@@ -160,4 +164,14 @@
 <div class="bottom"><span>© Kissinger Kissi</span><a href="#top">Back to top ↑</a></div>
 </div></footer>
 <dialog aria-labelledby="gallery-title"><div class="bar"><h3 id="gallery-title"></h3><button id="close" aria-label="Close screenshots">×</button></div><div class="preview-window"><img id="preview" alt=""></div><div class="bar"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
+<script>
+const stage=document.querySelector('.parking-stage'), expandParking=document.querySelector('#expand-parking')
+if(!document.fullscreenEnabled)expandParking.hidden=true
+expandParking.onclick=async()=>{
+ try{if(document.fullscreenElement===stage)await document.exitFullscreen()
+ else await stage.requestFullscreen()}
+ catch{location.href='./co-op-city-parking/'}
+}
+document.addEventListener('fullscreenchange',()=>expandParking.textContent=document.fullscreenElement===stage?'Exit full screen ⛶':'Full screen ⛶')
+</script>
 </body></html>
