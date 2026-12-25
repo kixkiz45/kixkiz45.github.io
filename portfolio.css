@@ -216,3 +216,8 @@ dialog:has(img[src*="gholdi-open"]),dialog:has(img[src*="gholdi-cape"]){max-widt
  #work-roles h4{font-size:21px}
 }
 #contact .buttons a{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+#ut-austin .school-mark{background:white;width:clamp(78px,8vw,116px);height:54px;padding:6px;box-sizing:border-box}
+@media(max-width:850px){
+ #ut-austin .school-mark{width:85px;height:44px}
+ #ut-austin h4{padding-left:98px}
+}
