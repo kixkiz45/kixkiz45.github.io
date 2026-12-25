@@ -118,3 +118,5 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .stack dt{font:500 11px/1.8 monospace;color:var(--mint);text-transform:uppercase;letter-spacing:1px}
 .stack dd{color:#d7dfdc;font-size:15px;line-height:1.45}
 @media(max-width:900px){.engineering{grid-template-columns:1fr;gap:28px}.stack{grid-template-columns:98px 1fr}}
+.more-grid .visual img[src$="passage.png"]{object-fit:cover;object-position:center;background:#0a1115}
+dialog:has(img[src$="storyd-table.webp"]){max-width:min(94vw,1080px)}
