@@ -35,10 +35,12 @@ p{color:var(--quiet);font-size:17px;line-height:1.65}
 .primary span{font-size:21px;line-height:1}
 .primary:hover{background:#c0f9e7;color:#101414;transform:translateY(-2px)}
 .github{gap:10px}
-.sculpture{position:relative;aspect-ratio:1;width:110%;margin-left:-5%;mix-blend-mode:screen}
-.sculpture .prism{display:block;width:100%;height:100%;position:absolute;inset:0;mask-image:radial-gradient(ellipse,#000 88%,transparent 100%)}
-figcaption{position:absolute;bottom:1%;right:5%;gap:14px;color:#a8b7b2;font-size:10px}
-#motion,.bar button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #596560;border-radius:50%;font-size:14px}
+.sculpture{position:relative;aspect-ratio:1;width:110%;margin-left:-5%;}
+#flight{position:absolute;inset:0 auto auto 0;z-index:4;pointer-events:none;mix-blend-mode:screen}
+.sculpture button{position:absolute;left:0;top:0;touch-action:none;cursor:grab;transition:none;clip-path:polygon(46% 0,100% 35%,91% 69%,53% 100%,0 66%,6% 34%)}
+.sculpture button:active{cursor:grabbing}
+.sculpture button:focus-visible{background:#9ce8cf55}
+.bar button{display:grid;place-items:center;width:38px;height:38px;border:1px solid #596560;border-radius:50%;font-size:14px}
 .section{padding:70px 0 96px;border-top:1px solid var(--rule)}
 .sectionhead{margin-bottom:50px}
 .sectionhead h2,footer h2{font-weight:400;font-size:clamp(47px,5.6vw,84px);letter-spacing:-.066em;line-height:1.08}
@@ -131,17 +133,17 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .more-grid .showcase .ghana-pair{aspect-ratio:200 / 69;display:flex;padding:0}
 .more-grid .ghana-pair img{position:static;flex:none;width:69%;height:100%;object-fit:cover;object-position:center;transform:none}
 .ghana-pair>span{width:31%;height:100%;overflow:hidden}
-.more-grid .ghana-pair span img{display:block;width:100%;height:107.6%;object-fit:fill;transform:translateY(-4.75%)}
+.more-grid .ghana-pair span img{display:block;width:100%;height:100%;object-fit:cover;transform:none}
 
 .visual:is([data-gallery="3"],[data-gallery="8"]){aspect-ratio:2}
 .visual:is([data-gallery="3"],[data-gallery="8"]):hover img{transform:none}
 .eden-player{position:relative}
-.eden-player .visual[data-gallery="8"]{aspect-ratio:720/390;background:#050e1a}
+.eden-player .visual[data-gallery]{aspect-ratio:1008/576;background:#0c1014}
 .eden-player video{display:block;width:100%;height:100%;object-fit:contain}
 #eden-toggle{position:absolute;right:12px;bottom:10px;border:1px solid #aacbd780;background:#081320ed;color:white;padding:7px 12px;border-radius:18px;font-size:13px}
 .more-grid .visual[data-gallery="2"]{aspect-ratio:1360/850;background:#101928}
 .more-grid .visual[data-gallery="2"] img{object-fit:cover;object-position:center;transform:none}
-dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
+#studio-preview{width:100%;max-height:68svh}
 
 .projects .showcase{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:36px;align-items:center}
 .showcase>.type,.showcase>h3,.showcase>p{grid-column:1}
@@ -175,3 +177,5 @@ dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
   #work-roles p .full{display:none}
   #work-roles p .medium{display:inline}
 }
+
+dialog:has(img[src*="gholdi-open"]),dialog:has(img[src*="gholdi-cape"]){max-width:min(94vw,46svh)}

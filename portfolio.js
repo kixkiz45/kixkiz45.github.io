@@ -1,12 +1,16 @@
 const galleries=[
- ['StrideFound',['login','Sign in with a sample account'],['home','Choose a task'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
+ ['StrideFound',['login','Sign in with a sample account'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
  ['Every Stem Teaches Me',['stem-notes','Notes · What would you take to a new city?'],['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
  ['Fieldar',['fieldar','Start an investigation'],['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
- ['Gholdi',['gholdi-search','Conversational search for GhanaMoves']],
+ ['Gholdi',['gholdi-search','Conversational search for GhanaMoves'],
+  ['gholdi-open','Opening Ask Gholdi on GhanaMoves'],
+  ['gholdi-cape','Cape Coast · Recommendations and local results'],
+  ['gholdi-os','Gholdi OS · Local knowledge base'],
+  ['gholdi-atlas','Gholdi OS · Connections across Ghanaian content']],
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
+ ['Eden Must Hold',['eden-studio','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
 const dialog=document.querySelector('dialog')
@@ -17,7 +21,17 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file==='eden-pair'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
+ const studio=document.querySelector('#studio-preview')
+ const videoSlide=file==='eden-studio'
+ photo.hidden=videoSlide
+ photo.style.display=videoSlide?'none':''
+ studio.hidden=!videoSlide
+ if(videoSlide){
+   if(!studio.src)studio.src='media/eden-studio.mp4'
+   studio.currentTime=reel.currentTime
+   if(!reduced.matches)studio.play().catch(()=>{})
+ }else studio.pause()
+ if(!videoSlide)photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
  photo.parentElement.scrollTop=0
  photo.alt=caption
  document.querySelector('#caption').textContent=(count>1?(index+1)+' / '+count+' · ':'')+caption
@@ -30,6 +44,7 @@ document.querySelectorAll('[data-gallery]').forEach(button=>button.onclick=()=>{
  slide(0)
  dialog.showModal()
 })
+dialog.addEventListener('close',()=>document.querySelector('#studio-preview').pause())
 prev.onclick=()=>slide(-1)
 next.onclick=()=>slide(1)
 document.querySelector('#close').onclick=()=>dialog.close()
@@ -43,8 +58,6 @@ dialog.addEventListener('click',e=>{
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()
 })
 
-const prism=document.querySelector('.prism')
-const motion=document.querySelector('#motion')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 // The backdrop stays in the viewport even when the crystal video scrolls away.
 const wind = (() => {
@@ -108,22 +121,10 @@ const wind = (() => {
     if(active){last=performance.now();raf=requestAnimationFrame(tick)}
   }
 })()
-let playing=!reduced.matches,visible=false
-function sync(){
- wind(playing&&!document.hidden)
- if(playing&&visible&&!document.hidden){
-  prism.play().catch(error=>{
-   if(error.name==='NotAllowedError'){playing=false;sync()}
-  })
- }else prism.pause()
- motion.textContent=playing?'Ⅱ':'▶'
- motion.setAttribute('aria-label',playing?'Pause animation':'Play animation')
-}
-motion.onclick=()=>{playing=!playing;sync()}
-new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(prism)
-document.addEventListener('visibilitychange',sync)
-reduced.onchange=()=>{playing=!reduced.matches;sync()}
-sync()
+function syncWind(){wind(!reduced.matches&&!document.hidden)}
+document.addEventListener('visibilitychange',syncWind)
+reduced.addEventListener('change',syncWind)
+syncWind()
 
 const reel=document.querySelector('.eden-player video')
 const toggle=document.querySelector('#eden-toggle')

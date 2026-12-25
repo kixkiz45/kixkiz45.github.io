@@ -7,10 +7,12 @@
 <title>Kissinger Kissi — Software Engineer &amp; Creative Technologist</title>
 <meta name="description" content="Kissinger Kissi builds full-stack applications, AI tools and narrative games. Explore his projects, play the demos and learn about his work.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="portfolio.css?v=32">
-<script defer src="portfolio.js?v=30"></script>
+<link rel="stylesheet" href="portfolio.css?v=33">
+<script defer src="portfolio.js?v=31"></script>
+<script defer src="crystals.js"></script>
 </head>
 <body id="top">
+<canvas id="flight" aria-hidden="true"></canvas>
 <canvas id="wind" aria-hidden="true"></canvas>
 <a class="skip" href="#work">Skip to projects</a>
 <header class="shell">
@@ -28,8 +30,11 @@
 <div class="buttons"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="https://github.com/kixkiz45" class="github"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2.1v3.3c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub ↗</a></div>
 </div>
 <figure class="sculpture">
-<video class="prism" aria-label="Prism Core, a floating crystal flanked by blue and amber shards" muted loop playsinline poster="media/prism-wind.png" src="media/prism-wind.mp4"></video>
-<figcaption><span>01 &nbsp;/&nbsp; Prism Core</span><button id="motion" aria-label="Pause animation">Ⅱ</button></figcaption>
+<video hidden muted loop playsinline preload="auto" src="media/crystals.mp4"></video>
+<img hidden src="media/crystals.png" alt="">
+<button aria-label="Throw blue crystal" title="Drag to throw or click to launch"></button>
+<button aria-label="Shatter central crystal" title="Click to shatter or drag to throw"></button>
+<button aria-label="Throw amber crystal" title="Drag to throw or click to launch"></button>
 </figure>
 </section>
 <section id="work" class="shell section">
@@ -60,10 +65,10 @@
 <div class="parking-stage">
 <iframe title="Co-op City Parking · Simulated traffic, camera selection and playback controls" src="./co-op-city-parking/?embed=1&amp;v=4" loading="lazy"></iframe>
 </div></article>
-<article id="gholdi"><button class="visual extra" data-gallery="3" aria-label="Enlarge Gholdi preview"><img loading="lazy" src="media/gholdi-search.png" alt="Gholdi conversational search, illustrated with a gold headdress"><span class="expand">⤢</span></button><div class="type">Applied AI · Conversational search</div><h3>Gholdi</h3>
+<article id="gholdi"><button class="visual extra" data-gallery="3" aria-label="View Gholdi screenshots"><img loading="lazy" src="media/gholdi-search.png" alt="Gholdi conversational search, illustrated with a gold headdress"><span class="expand">⤢</span></button><div class="type">Applied AI · Conversational search</div><h3>Gholdi</h3>
 <p>I helped fine-tune a Qwen model for GhanaMoves and used Python to index posts, captions and links. Gholdi expands queries with Ghanaian synonyms and spelling variants in Twi, Ga, Ewe and Pidgin, so people can find relevant content even when their wording differs from the original post.</p>
 <ul class="tags"><li>Python</li><li>Qwen</li><li>LLM fine-tuning</li><li>Information retrieval</li></ul>
-<div class="links"><a href="https://ghanamoves.com/">Visit GhanaMoves ↗</a></div></article>
+<div class="links"><a href="https://ghanamoves.com/">Visit GhanaMoves ↗</a><button data-gallery="3" data-start="1">Chat and Gholdi OS screenshots</button></div></article>
 <article id="passage">
 <button class="visual extra" data-gallery="6" aria-label="Explore Passage screenshots"><img loading="lazy" src="media/passage.png" alt="A glowing ink sculpture with a red bead and a gold path in Passage"><span class="expand">⤢</span></button>
 <div class="type">Touch interaction · Game development</div><h3>Passage</h3>
@@ -76,20 +81,20 @@
 <div class="links"><a href="https://ghanamoves.com/entertainment">Entertainment ↗</a><a href="https://ghanamoves.com/">Homepage ↗</a><a href="https://ghanamoves.com/news">News ↗</a></div>
 <div class="visual ghana-pair">
 <img loading="lazy" src="media/ghanamoves.jpg" alt="GhanaMoves — A home away from home">
-<span><img loading="lazy" src="media/gm-dj-board.jpg" alt="GhanaMoves community notice board"></span>
+<span><img loading="lazy" src="media/gm-lower.jpg" alt="GhanaMoves homepage with community listings, news and events"></span>
 </div>
 </article>
 <article id="every-stem">
-<button class="visual" data-gallery="1" aria-label="View Every Stem Teaches Me screenshots"><img src="media/stem-notes.jpg" alt="Martha and Luz in the garden beside a question about what to take to a new city"><span class="expand">⤢</span></button>
+<button class="visual" data-gallery="1" data-start="2" aria-label="View Every Stem Teaches Me screenshots"><img src="media/story.jpg" alt="The Chipped Cup from Every Stem Teaches Me"><span class="expand">⤢</span></button>
 <div class="type">Game design &nbsp; / &nbsp; Independent project</div>
 <h3>Every Stem Teaches Me</h3>
 <p>Drawing on my studies in social psychology, I designed this game to help older adults navigate aging and stay connected with younger generations. Across six garden visits, Martha and her granddaughter Luz share clues and work through misunderstandings as they solve puzzles together.</p>
 <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Playwright</li></ul>
-<div class="links"><a href="./every-stem-teaches-me-demo/">Play the demo ↗</a><button data-gallery="1">Screenshots</button><a href="https://github.com/kixkiz45/Every-Stem-Teaches-Me-Demo">Demo code ↗</a></div>
+<div class="links"><a href="./every-stem-teaches-me-demo/">Play the demo ↗</a><button data-gallery="1" data-start="2">Screenshots</button><a href="https://github.com/kixkiz45/Every-Stem-Teaches-Me-Demo">Demo code ↗</a></div>
 </article>
 <article id="eden-must-hold">
 <div class="eden-player">
-<button class="visual extra" data-gallery="7" aria-label="Enlarge Eden Must Hold character animations"><video muted playsinline loop preload="metadata" poster="media/eden-trooper.jpg" src="media/eden-loop.mp4"></video><span class="expand">⤢</span></button>
+<button class="visual extra" data-gallery="7" aria-label="Enlarge Eden Must Hold character animations"><video muted playsinline loop preload="metadata" poster="media/eden-studio.jpg" src="media/eden-studio.mp4"></video><span class="expand">⤢</span></button>
 <button id="eden-toggle">Play</button>
 </div>
 <div class="type">Animation engineering · Applied AI</div><h3>Eden Must Hold</h3>
@@ -158,5 +163,5 @@
 <div class="buttons" style="flex-wrap:wrap"><a class="primary" href="https://www.linkedin.com/in/kissingerkissi/">Message me on LinkedIn ↗</a><a href="https://github.com/kixkiz45">GitHub ↗</a><a href="mailto:kissingerkissi7@gmail.com">Gmail ↗</a></div>
 <div class="bottom"><span>© Kissinger Kissi</span><a href="#top">Back to top ↑</a></div>
 </div></footer>
-<dialog aria-labelledby="gallery-title"><div class="bar"><h3 id="gallery-title"></h3><button id="close" aria-label="Close screenshots">×</button></div><div class="preview-window"><img id="preview" alt=""></div><div class="bar"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
+<dialog aria-labelledby="gallery-title"><div class="bar"><h3 id="gallery-title"></h3><button id="close" aria-label="Close screenshots">×</button></div><div class="preview-window"><img id="preview" alt=""><video id="studio-preview" muted playsinline loop controls hidden aria-label="Eight-direction character animation"></video></div><div class="bar"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Next screenshot">→</button></div></dialog>
 </body></html>
