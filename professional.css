@@ -1,0 +1,37 @@
+#switcher{gap:24px}
+#switcher .choose{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+#switcher .choose h3{margin:0;font-size:clamp(25px,2.4vw,36px);letter-spacing:-.04em}
+.choose span{color:#bfd2cd;font-size:15px}
+#switcher [role=tablist]{grid-template-columns:1fr 1fr 1.35fr 1.12fr;gap:12px}
+#switcher [role=tab]{display:grid;grid-template-columns:52px 1fr 20px;gap:12px;padding:11px;min-height:76px;border:1px solid #40504f;border-radius:14px;background:#182120;cursor:pointer;color:#e6efed;transition:background .16s,border-color .16s}
+#switcher [role=tab] img{height:52px;width:52px;border-radius:9px;object-fit:cover;object-position:center}
+#switcher #pick-gholdi img{object-position:0% center}
+#switcher #pick-eden-must-hold img{object-position:94% center}
+#switcher [role=tab] b{font-size:clamp(15px,1.3vw,19px);font-weight:550;letter-spacing:-.02em;line-height:1.15}
+#switcher [role=tab] i:after{content:'›';font:25px/1 Arial;color:var(--mint)}
+#switcher [role=tab][aria-selected=true]{background:linear-gradient(135deg,#224cc3,#122f89);border-color:#8eaaff;color:white}
+#switcher [role=tab][aria-selected=true] i:after{content:'✓';font-size:16px;color:white}
+#switcher [role=tab]:hover{border-color:var(--mint)}
+#switcher [role=tab]:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+#switcher .copy{align-self:center}
+#switcher .copy p,.feature p{font-size:16px;line-height:1.48}
+#work-roles p{font-size:16px}
+#education .entry{padding-block:24px}
+#education p+p{margin-top:7px}
+@media(max-width:1100px){
+ #switcher [role=tablist]{grid-template-columns:1fr 1fr}
+ #switcher [role=tab]{grid-template-columns:43px 1fr 15px;padding:8px;gap:9px;min-height:64px}
+ #switcher [role=tab] img{width:43px;height:43px}
+}
+@media(max-width:650px){
+ #switcher .choose{align-items:start;flex-direction:column;gap:4px}
+ #switcher{gap:15px}
+ #switcher [role=tablist]{gap:8px}
+ #switcher [role=tab]{grid-template-columns:34px 1fr 9px;padding:7px;gap:6px}
+ #switcher [role=tab] img{width:34px;height:38px}
+ #switcher [role=tab] b{font-size:14px}
+ #switcher [role=tab] i:after{font-size:18px}
+ #switcher [role=tab][aria-selected=true] i:after{font-size:12px}
+ #switcher .copy p,.feature p,#work-roles p,#education p,.engineering p,.intro p,article>p{font-size:15px;line-height:1.46}
+}
+.sculpture{overflow:clip}

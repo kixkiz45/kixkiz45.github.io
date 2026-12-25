@@ -28,9 +28,61 @@
 .embedded #camera-picker{display:flex;align-items:center;gap:10px;margin:0;min-width:0}
 .embedded #camera-picker:has(select)::before{content:"Track vehicles";font-size:14px;font-weight:700;white-space:nowrap}
 .embedded #camera-picker select{font:600 14px var(--font);max-width:min(55vw,320px);color:#244270;background:#eff5ff;border:1px solid #adc4df;border-radius:8px;padding:9px;cursor:pointer}
+.embedded .stage .stage-bar{padding:4px}
+.embedded #camera-picker select{font-size:13px;padding:5px 8px}
+.embedded #camera-picker:has(select)::before{font-size:12px}
+.embedded .resident .playback{padding:5px 8px}
+.embedded .resident .scene-credit{margin:2px 8px;font-size:10px;line-height:1.2}
+.embedded .stage :is(button,select){min-height:32px;padding:4px 8px;font-size:13px}
+.embedded .resident .playback-row{gap:5px;align-items:center}
+.embedded .resident .playback .clock{font-size:16px;min-width:0;line-height:1.15}
+.embedded .resident .playback .clock .muted{font-size:11px}
+.embedded .resident .playback .scrubber{height:20px;min-height:20px;margin:0}
+.embedded .resident .playback{gap:3px}
+@media(max-width:720px){
+.embedded .resident .stage .scene-weather{display:none}
+.embedded .resident .stage .scene-hud{font-size:11px;line-height:1.25}
+.embedded .resident .stage .scene-legend{font-size:10px;gap:4px;line-height:1.1}
+.embedded .resident .playback-row{display:flex;justify-content:space-between}
+.embedded .resident .playback-row .inline{font-size:12px;gap:3px;min-width:0}
+.embedded .resident .playback-row .clock{flex:1 0 100%;text-align:center}
+.embedded .resident .playback-row .clock .muted{display:inline}
+}
+@media(max-width:720px){.embedded .stage .scene-hud span{font-size:10px;line-height:1.15}.embedded .resident .stage .playback-row .clock strong{font-size:16px}.embedded .resident .stage .playback-row .clock .muted{font-size:10px}}
+
+.embedded body,.embedded #root,.embedded .shell,.embedded .resident .stage,.embedded .stage .stage-bar,.embedded .resident .stage .playback,.embedded .resident .scene3d{background:#101919!important;color:#eef7f4;border:0;box-shadow:none}
+.embedded .resident .stage :is(select,.btn,.clock,.inline,.muted,.clock strong){color:#224cc3!important}
+.embedded .resident .stage :is(select,.btn){background:#223332!important;border-color:#445957}
+.embedded .resident .stage .scene3d{position:relative}
+.embedded .resident .scene-credit{position:absolute;bottom:3px;right:3px;background:#071011de;color:#fff;padding:2px 6px;z-index:5;border-radius:4px;margin:0;max-width:92%}
+.embedded .scene-credit summary{cursor:pointer}
+.embedded .scene-credit a{color:white;text-decoration:underline}
+@media(max-width:720px){.embedded .resident .scene-legend{bottom:22px}}
+
+.embedded .resident .stage :is(.stage-bar,.playback){background:white!important;color:#224cc3;color-scheme:light}
+.embedded .resident .stage :is(select,.btn){background:white!important;border-color:#b5c6ef;color:#224cc3!important}
+.embedded .resident .stage :is(select,.btn):hover{background:#edf3ff!important}
+.embedded .resident .stage :is(select,.btn,.scrubber):focus-visible{outline:2px solid #224cc3;outline-offset:2px}
+.embedded .resident .stage .playback .scrubber{accent-color:#224cc3;background:#eef3ff;border-radius:12px;padding:0 4px;cursor:pointer;color-scheme:light}
+.embedded .scrubber::-webkit-slider-thumb{box-shadow:0 0 0 2px white;border-radius:50%}
+.embedded .scrubber::-moz-range-thumb{background:#224cc3;border:2px solid white}
+.embedded #camera-picker::before,.embedded .resident .stage .playback-row span{color:#224cc3!important}
 </style></head>
   <body>
     <div id="root"></div>
     <noscript>Co-op City Parking needs JavaScript. All data in this demo is synthetic.</noscript>
-  </body>
+  <script>
+if (self !== top) {
+ const observer=new MutationObserver(()=>{
+  const credit=document.querySelector('.scene-credit');
+  if (credit && !credit.querySelector('details')) {
+   credit.textContent=credit.textContent.replace(/^Drag to orbit,.*?select a curb\. /,'');
+   const source=credit.textContent.split('contributors.').pop();
+   credit.innerHTML='<details><summary>© OpenStreetMap</summary><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></details>';
+   credit.firstChild.append(source);
+  }
+ });
+ observer.observe(document.getElementById('root'),{childList:true,subtree:true});
+}
+</script></body>
 </html>

@@ -134,7 +134,7 @@ const reel=document.querySelector('.eden-player video')
 const toggle=document.querySelector('#eden-toggle')
 let enabled=!reduced.matches, reelVisible=false
 function syncReel(){
- if(enabled && reelVisible && !document.hidden && !dialog.open) reel.play().catch(()=>{})
+ if(!reel.closest('[inert]') && enabled && reelVisible && !document.hidden && !dialog.open) reel.play().catch(()=>{})
  else reel.pause()
 }
 toggle.onclick=()=>{enabled=reel.paused;syncReel()}

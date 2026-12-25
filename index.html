@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="portfolio.css?v=39">
 <script defer src="portfolio.js?v=42"></script>
 <script defer src="crystals.js?v=3"></script>
-</head>
+<link rel="stylesheet" href="switch.css?v=2"><script defer src="switch.js"></script><link rel="stylesheet" href="index-five.css?v=7"><script defer src="index-five.js"></script><link rel="stylesheet" href="professional.css"></head>
 <body id="top">
 <canvas id="flight" aria-hidden="true"></canvas>
 <canvas id="wind" aria-hidden="true"></canvas>
@@ -37,8 +37,7 @@
 </section>
 <section id="work" class="shell section">
 <div class="sectionhead"><h2>Selected <em>work</em></h2><small>01 / Projects</small></div>
-<div class="projects">
-<article>
+<div class="work-index"><div class="project-list" aria-label="Select a project" role="group"><button aria-controls="stridefound" aria-pressed="true" class="pick"><img src="media/browse.jpg" alt=""><span><b>StrideFound</b><span>Pace University &nbsp; / &nbsp; Software Engineering Studio</span></span><i aria-hidden="true">↗</i></button><button aria-controls="end-it" aria-pressed="false" class="pick"><img src="media/endit-north.jpg" alt=""><span><b>End It</b><span>Mapping and community reporting · Prototype</span></span><i aria-hidden="true">↗</i></button><button aria-controls="storyd" aria-pressed="false" class="pick"><img src="media/storyd-approval-final.webp" alt=""><span><b>Storyd</b><span>Enterprise production platform · Applied AI</span></span><i aria-hidden="true">↗</i></button><button aria-controls="fieldar" aria-pressed="false" class="pick"><img src="media/fieldar.jpg" alt=""><span><b>Fieldar</b><span>Applied AI · Research & prediction</span></span><i aria-hidden="true">↗</i></button></div><div class="feature" aria-live="polite"><article id="stridefound">
 <button class="visual campus" data-gallery="0" title="View StrideFound screenshots">
 <span class="sf-brand">Stride<span>Found</span></span>
 <span class="sf-window"><img src="media/matches.jpg" alt="StrideFound’s ranked wallet matches, with similarity scores and explanations"></span>
@@ -48,31 +47,51 @@
 <p>Our four-person team built StrideFound to help students and faculty recover lost belongings. We used Java 25 and Spring Boot 4.1.1 to build a service that ranks possible matches by category, description, color, date and location. Each result shows how the score was calculated.</p>
 <ul class="tags"><li>Java 25</li><li>Spring Boot 4.1.1</li><li>Spring Data JPA</li><li>H2</li><li>JUnit</li></ul>
 <div class="links"><a href="./stridefound-demo/">Try the demo ↗</a><button data-gallery="0">Screenshots</button><a href="https://github.com/kixkiz45/Stridefound">Original project on GitHub ↗</a></div>
-</article>
-<article id="end-it"><button class="visual extra" data-gallery="4" aria-label="Enlarge End It preview"><img loading="lazy" src="media/endit-nigeria.jpg" alt="End It prototype map with historical sample estimates, not current alerts"><span class="expand">⤢</span></button><div class="type">Mapping and community reporting · Prototype</div><h3>End It</h3><p>I built a geospatial early warning platform for West Africa. The interactive map lets visitors explore 836 historical records in English or Hausa, filter reports and compare archived risk estimates. The demo sends no alerts.</p><ul class="tags"><li>Python</li><li>MapLibre</li><li>GeoJSON</li></ul><div class="links"><a href="./end-it-demo/">Explore the map ↗</a><button data-gallery="4">Map views</button><a href="https://github.com/kixkiz45/End-It">Code ↗</a></div></article>
-</div>
-<h3 class="more">More projects</h3><div class="projects more-grid">
-<article><button class="visual extra story-art" data-gallery="5" aria-label="Storyd &nbsp; / &nbsp; 01–05 — View workspace concept and artwork"><img loading="lazy" src="media/storyd-seed.webp" alt="Two creators explore an idea as a colorful world emerges from an open book"><span class="art-count">Storyd &nbsp; / &nbsp; 01–05</span><span class="expand">⤢</span></button><div class="type">Enterprise production platform · Applied AI</div><h3>Storyd</h3><p>I’m building Storyd to support multiple productions in parallel. I research training methods for LLM agents and use controlled experiments and regression tests to evaluate instruction following, context retrieval and error recovery.</p></article>
-<article id="fieldar"><button class="visual extra" data-gallery="2" aria-label="View Fieldar agents and research results"><img loading="lazy" src="media/fieldar.jpg" alt="Fieldar’s new investigation workspace"><span class="expand">⤢</span></button><div class="type">Applied AI · Research & prediction</div><h3>Fieldar</h3><p>I built Fieldar with a council of AI agents. Workflow maps process bottlenecks, Evidence checks claims against data, and Delivery assesses feasibility. A Chair agent synthesizes their reviews. I tested predictive models on Kenyan food prices, Austin service requests and NYC property filings.</p>
-<ul class="tags"><li>Applied AI</li><li>Predictive modeling</li><li>Field research</li></ul><div class="links"><button data-gallery="2" data-start="1">View proposal council ↗</button></div></article>
+</article><article id="end-it" hidden><button class="visual extra" data-gallery="4" aria-label="Enlarge End It preview"><img loading="lazy" src="media/endit-nigeria.jpg" alt="End It prototype map with historical sample estimates, not current alerts"><span class="expand">⤢</span></button><div class="type">Mapping and community reporting · Prototype</div><h3>End It</h3><p>I built a geospatial early warning platform for West Africa. The interactive map lets visitors explore 836 historical records in English or Hausa, filter reports and compare archived risk estimates. The demo sends no alerts.</p><ul class="tags"><li>Python</li><li>MapLibre</li><li>GeoJSON</li></ul><div class="links"><a href="./end-it-demo/">Explore the map ↗</a><button data-gallery="4">Map views</button><a href="https://github.com/kixkiz45/End-It">Code ↗</a></div></article><article id="storyd" hidden><button class="visual extra story-art" data-gallery="5" aria-label="Storyd &nbsp; / &nbsp; 01–05 — View workspace concept and artwork"><img loading="lazy" src="media/storyd-seed.webp" alt="Two creators explore an idea as a colorful world emerges from an open book"><span class="art-count">Storyd &nbsp; / &nbsp; 01–05</span><span class="expand">⤢</span></button><div class="type">Enterprise production platform · Applied AI</div><h3>Storyd</h3><p>I’m building Storyd to support multiple productions in parallel. I research training methods for LLM agents and use controlled experiments and regression tests to evaluate instruction following, context retrieval and error recovery.</p></article><article id="fieldar" hidden><button class="visual extra" data-gallery="2" data-start="1" aria-label="Enlarge the Fieldar Proposal Council"><img loading="lazy" src="media/fieldar-council-page.jpg" alt="Fieldar council with Workflow, Evidence, Delivery and Chair agents"><span class="expand">⤢</span></button><div class="type">Applied AI · Research & prediction</div><h3>Fieldar</h3><p>I built Fieldar with a council of AI agents. Workflow maps process bottlenecks, Evidence checks claims against data, and Delivery assesses feasibility. A Chair agent synthesizes their reviews. I tested predictive models on Kenyan food prices, Austin service requests and NYC property filings.</p>
+<ul class="tags"><li>Applied AI</li><li>Predictive modeling</li><li>Field research</li></ul><div class="links"><button data-gallery="2" data-start="1">View proposal council ↗</button></div></article></div></div><h3 class="more">More projects</h3><div class="projects more-grid">
 <article id="co-op-city" class="showcase">
 <div class="type">Computer vision · Geospatial simulation</div><h3>Co-op City Parking</h3>
 <p>I built this prototype to help address Co-op City’s parking crisis. It tracks vehicles across eight simulated camera views and merges overlapping detections to avoid counting the same car twice. The planner uses curb occupancy, arrival time and walking distance to recommend where to park on Einstein Loop.</p>
 <ul class="tags"><li>Object tracking</li><li>Three.js</li><li>TypeScript</li><li>Python</li></ul>
 <div class="links"><a class="primary" href="./co-op-city-parking/">Open full app ↗</a><a href="https://github.com/kixkiz45/Co-op-city-parking-app">Code ↗</a></div>
 <div class="parking-stage">
-<iframe title="Co-op City Parking · Simulated traffic, camera selection and playback controls" src="./co-op-city-parking/?embed=1&amp;v=4" loading="lazy"></iframe>
+<iframe title="Co-op City Parking · Simulated traffic, camera selection and playback controls" data-src="./co-op-city-parking/?embed=1&amp;v=8" loading="lazy"></iframe>
+<script>
+{
+const frame=document.querySelector('#co-op-city iframe');
+const base=location.protocol==='file:'?'https://kixkiz45.github.io/':location.href;
+frame.src=new URL(frame.dataset.src,base);
+const link=document.querySelector('#co-op-city a.primary');
+link.href=new URL(link.getAttribute('href'),base);
+}
+</script>
 </div></article>
-<article id="gholdi"><button class="visual extra" data-gallery="3" aria-label="View Gholdi screenshots"><img loading="lazy" src="media/gholdi-search.png" alt="Gholdi conversational search, illustrated with a gold headdress"><span class="expand">⤢</span></button><div class="type">Applied AI · Conversational search</div><h3>Gholdi</h3>
+<div id="switcher"><div class="choose"><h3>AI, games &amp; animation</h3><span>Select a project to explore</span></div><div role="tablist" aria-label="Project previews"><button role="tab" id="pick-gholdi" aria-controls="gholdi"><img src="media/gholdi-search.png" loading="lazy" alt=""><b>Gholdi</b><i aria-hidden="true"></i></button><button role="tab" id="pick-passage" aria-controls="passage"><img src="media/passage.png" loading="lazy" alt=""><b>Passage</b><i aria-hidden="true"></i></button><button role="tab" id="pick-every-stem" aria-controls="every-stem"><img src="media/story.jpg" loading="lazy" alt=""><b>Every Stem Teaches Me</b><i aria-hidden="true"></i></button><button role="tab" id="pick-eden-must-hold" aria-controls="eden-must-hold"><img src="media/eden-trooper.jpg" loading="lazy" alt=""><b>Eden Must Hold</b><i aria-hidden="true"></i></button></div><div class="panels"><article role="tabpanel" aria-labelledby="pick-gholdi" id="gholdi"><button class="visual extra" data-gallery="3" aria-label="View Gholdi screenshots"><img loading="lazy" src="media/gholdi-search.png" alt="Gholdi conversational search, illustrated with a gold headdress"><span class="expand">⤢</span></button><div class="copy"><div class="type">Applied AI · Conversational search</div><h3>Gholdi</h3>
 <p>I helped fine-tune a Qwen model for GhanaMoves and used Python to index posts, captions and links. Gholdi expands queries with Ghanaian synonyms and spelling variants in Twi, Ga, Ewe and Pidgin, so people can find relevant content even when their wording differs from the original post.</p>
 <ul class="tags"><li>Python</li><li>Qwen</li><li>LLM fine-tuning</li><li>Information retrieval</li></ul>
-<div class="links"><a href="https://ghanamoves.com/">Visit GhanaMoves ↗</a><button data-gallery="3" data-start="1">Chat and Gholdi OS screenshots</button></div></article>
-<article id="passage">
+<div class="links"><a href="https://ghanamoves.com/">Visit GhanaMoves ↗</a><button data-gallery="3" data-start="1">Chat and Gholdi OS screenshots</button></div></div></article><article role="tabpanel" aria-labelledby="pick-passage" id="passage">
 <button class="visual extra" data-gallery="6" aria-label="Explore Passage screenshots"><img loading="lazy" src="media/passage.png" alt="A glowing ink sculpture with a red bead and a gold path in Passage"><span class="expand">⤢</span></button>
-<div class="type">Touch interaction · Game development</div><h3>Passage</h3>
+<div class="copy"><div class="type">Touch interaction · Game development</div><h3>Passage</h3>
 <p>I collaborated with a pediatric occupational therapist to design a game that helps children practice hand–eye coordination and fine motor skills. Players of all ages can draw with their fingertips, turning simple strokes into intricate artwork.</p>
 <div class="links"><button data-gallery="6">View two previews ↗</button></div>
-</article>
+</div></article><article role="tabpanel" aria-labelledby="pick-every-stem" id="every-stem">
+<button class="visual" data-gallery="1" data-start="2" aria-label="View Every Stem Teaches Me screenshots"><img src="media/story.jpg" alt="The Chipped Cup from Every Stem Teaches Me"><span class="expand">⤢</span></button>
+<div class="copy"><div class="type">Psychology-Informed Game Design · Interactive Storytelling</div>
+<h3>Every Stem Teaches Me</h3>
+<p>Drawing on my background in psychology, I designed an interactive narrative exploring aging, empathy, and intergenerational relationships. The game encourages younger and older adults to understand each other’s perspectives while helping older adults navigate the emotional and social challenges of aging.</p>
+<ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Playwright</li></ul>
+<div class="links"><a href="./every-stem-teaches-me-demo/">Play the demo ↗</a><button data-gallery="1" data-start="2">Screenshots</button><a href="https://github.com/kixkiz45/Every-Stem-Teaches-Me-Demo">Demo code ↗</a></div>
+</div></article><article role="tabpanel" aria-labelledby="pick-eden-must-hold" id="eden-must-hold">
+<div class="eden-player">
+<button class="visual extra" data-gallery="7" aria-label="Enlarge Eden Must Hold character animations"><video muted playsinline loop preload="metadata" poster="media/eden.png" src="media/eden-quartet.mp4?v=2"></video><span class="expand">⤢</span></button>
+<button id="eden-toggle">Play</button>
+</div>
+<div class="copy"><div class="type">Animation engineering · Applied AI</div><h3>Eden Must Hold</h3>
+<p>I built a pipeline that assigns AI agents specific isometric views to generate 2D character animations in batches. Python scripts pack the frames into sprite sheets and check directional coverage. One character set includes 312 movement clips across 39 characters and eight directions. My Rust and Bevy engine uses angular thresholds to prevent flicker when characters turn.</p>
+<ul class="tags"><li>Generative AI</li><li>Rust</li><li>Bevy</li><li>Python</li></ul>
+<div class="links"><button data-gallery="7">View animation and lore art ↗</button></div>
+</div></article></div></div>
+
 <article class="showcase" id="ghanamoves-project">
 <div class="type">Team project · Technical project management</div><h3>GhanaMoves.com</h3>
 <p>Our team built GhanaMoves to connect Ghanaians worldwide with local businesses, events and news. As project manager, I coordinate development and releases. I also build features in React and TypeScript, test user workflows and help integrate Gholdi, our AI search assistant.</p>
@@ -82,24 +101,8 @@
 <span><img loading="lazy" src="media/gm-community.jpg" alt="GhanaMoves homepage with community listings, news and events"></span>
 </div>
 </article>
-<article id="every-stem">
-<button class="visual" data-gallery="1" data-start="2" aria-label="View Every Stem Teaches Me screenshots"><img src="media/story.jpg" alt="The Chipped Cup from Every Stem Teaches Me"><span class="expand">⤢</span></button>
-<div class="type">Psychology-Informed Game Design · Interactive Storytelling</div>
-<h3>Every Stem Teaches Me</h3>
-<p>Drawing on my background in psychology, I designed an interactive narrative exploring aging, empathy, and intergenerational relationships. The game encourages younger and older adults to understand each other’s perspectives while helping older adults navigate the emotional and social challenges of aging.</p>
-<ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Playwright</li></ul>
-<div class="links"><a href="./every-stem-teaches-me-demo/">Play the demo ↗</a><button data-gallery="1" data-start="2">Screenshots</button><a href="https://github.com/kixkiz45/Every-Stem-Teaches-Me-Demo">Demo code ↗</a></div>
-</article>
-<article id="eden-must-hold">
-<div class="eden-player">
-<button class="visual extra" data-gallery="7" aria-label="Enlarge Eden Must Hold character animations"><video muted playsinline loop preload="metadata" poster="media/eden.png" src="media/eden-quartet.mp4?v=2"></video><span class="expand">⤢</span></button>
-<button id="eden-toggle">Play</button>
+
 </div>
-<div class="type">Animation engineering · Applied AI</div><h3>Eden Must Hold</h3>
-<p>I built a pipeline that assigns AI agents specific isometric views to generate 2D character animations in batches. Python scripts pack the frames into sprite sheets and check directional coverage. One character set includes 312 movement clips across 39 characters and eight directions. My Rust and Bevy engine uses angular thresholds to prevent flicker when characters turn.</p>
-<ul class="tags"><li>Generative AI</li><li>Rust</li><li>Bevy</li><li>Python</li></ul>
-<div class="links"><button data-gallery="7">View animation and lore art ↗</button></div>
-</article></div>
 </section>
 <section id="about" class="shell section">
 <div class="sectionhead"><div class="about-title"><img id="portrait" src="media/kissinger.png" alt="Kissinger Kissi" width="150" height="150"><h2>About <em>me</em></h2></div><small>02 / Background</small></div>
@@ -108,14 +111,14 @@
 <h3>Full-stack software engineer focused on applied AI</h3>
 <dl class="stack">
 <dt>Frontend</dt><dd>React, TypeScript, JavaScript</dd>
-<dt>Backend</dt><dd>Java, Spring Boot, Python, Node.js, PostgreSQL</dd>
+<dt>Backend</dt><dd>Java, Spring Boot, Python, Rust, Node.js, PostgreSQL</dd>
 <dt>Applied AI</dt><dd>LLM evaluation, fine-tuning, multi-agent systems</dd>
 <dt>Testing</dt><dd>JUnit, Playwright, regression testing</dd>
 </dl>
 </div>
-<div><p>I build web applications and AI tools, from the APIs that process data to the interfaces people use to make decisions. I’m pursuing an M.S. in Software Development and Engineering at Pace University and looking for opportunities in full-stack and applied AI engineering.</p>
-<p>On our StrideFound team, my role was to develop the matching feature. My work covered the scoring algorithm, the Spring Boot API, the results page and JUnit tests for false matches.</p>
-<p>My applied AI work spans model evaluation, fine-tuning and integration testing. I focus on how systems behave when inputs change and how to catch regressions before release.</p>
+<div><p>I’m a software engineer and creative technologist with a background in psychology, visual art, music production, and cinematography. My multidisciplinary experience shapes how I approach system design, human interaction, and creative problem-solving.</p>
+<p>My technical work spans full-stack development, applied AI, LLM fine-tuning, multi-agent systems, computer vision, and AI-powered animation pipelines. I’m particularly interested in developing intelligent systems that expand human creativity and solve real-world problems.</p>
+<p>I bring an engineering mindset to creative production and a creative perspective to software engineering, with a strong emphasis on experimentation, quality assurance, and technical innovation.</p>
 <div class="links"><a href="https://github.com/kixkiz45">View my GitHub ↗</a><a href="https://www.linkedin.com/in/kissingerkissi/">Connect on LinkedIn ↗</a></div></div>
 </div>
 </section>
@@ -127,9 +130,6 @@
 <div class="entry" id="appsake"><img class="company-mark" src="media/appsake-mark.png" alt="" width="52" height="52" loading="lazy"><h4>Appsake</h4><small>Co-founder</small><p><span class="full">We work with users to find out where they get stuck and turn those conversations into requirements for our developers. We manage testing and releases, checking that each fix solves the reported problem and leaves existing workflows intact.</span><span class="medium">We turn user feedback into detailed requirements for our developers. Before each release, we test the reported issue again and check that existing workflows still work.</span></p></div>
 <div class="entry" id="uber-ai"><img class="company-mark" src="media/uber-mark.png" alt="" width="52" height="52" loading="lazy"><h4>Uber AI Solutions</h4><small>AI data evaluation</small><p><span class="full">I annotate data for training and evaluating generative AI models. When a label depends on context, I compare the example with similar cases in the guidelines. I use charts to spot unusual patterns and review examples that may have been mislabeled.</span><span class="medium">I annotate data for generative AI training and evaluation. I use charts to spot inconsistent labels and review each of the examples against the annotation guidelines.</span></p></div>
 </div></div>
-<div class="split" id="services"><h3>Services</h3>
-<ul class="tags" style="margin:0"><li>Full-stack development</li><li>AI integration</li><li>LLM evaluation</li><li>Software QA and testing</li><li>Technical project management</li></ul>
-</div>
 <div class="split" id="education"><h3>Education</h3><div>
 <div class="entry" id="pace">
 <img class="school-mark" src="media/pace-wordmark.svg" width="64" height="64" alt="" loading="lazy">
