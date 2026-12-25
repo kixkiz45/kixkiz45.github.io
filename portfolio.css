@@ -215,3 +215,4 @@ dialog:has(img[src*="gholdi-open"]),dialog:has(img[src*="gholdi-cape"]){max-widt
  #work-roles :is(h4,small){padding-left:58px}
  #work-roles h4{font-size:21px}
 }
+#contact .buttons a{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
