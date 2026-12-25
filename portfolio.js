@@ -2,7 +2,7 @@ const galleries=[
  ['StrideFound',['login','Sign in with a sample account'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
  ['Every Stem Teaches Me',['stem-notes','Notes · What would you take to a new city?'],['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
  ['Fieldar',['fieldar','Start an investigation'],
-  ['fieldar-team','Fieldar · Proposal review team'],
+  ['fieldar-council-page','Fieldar · Proposal Council · Workflow, Evidence, Delivery and Chair'],
   ['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves'],
   ['gholdi-open','Opening Ask Gholdi on GhanaMoves'],
