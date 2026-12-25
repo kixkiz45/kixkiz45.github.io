@@ -3,11 +3,11 @@ const galleries=[
  ['Every Stem Teaches Me',['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
  ['Fieldar',['fieldar','Start an investigation'],['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves']],
- ['End It',['endit','Historical prototype screen · Not a live alert map']],
+ ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden','Original title artwork']]
+ ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -17,7 +17,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file==='eden-cyber'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
+ photo.src='media/'+file+(file==='eden-pair'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
  dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
@@ -164,7 +164,7 @@ function syncStudies(){
  if(!rotateStudies || !studyVisible || document.hidden || dialog.open || document.activeElement===studyButton)return
  studyTimer=setTimeout(()=>{
   studyIndex=(studyIndex+1)%3
-  const [file,caption]=galleries[2][studyIndex+1]
+  const [file,caption]=galleries[2][studyIndex+2]
   studyImage.src='media/'+file+'.jpg'
   studyImage.alt=caption
   studyButton.dataset.start=studyIndex+1

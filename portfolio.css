@@ -148,4 +148,4 @@ dialog.long-page img{max-height:none}
 .study-player .visual img{object-fit:contain;object-position:center!important;transform:none!important}
 .study-controls{display:flex;align-items:center;justify-content:space-between;padding:5px 16px;color:#c7e6de;font-size:14px}
 #study-toggle{padding:9px 7px;color:var(--mint)}
-dialog img[src$="eden-cyber.gif"]{max-width:720px;margin:auto}
+dialog img[src$="eden-pair.gif"]{max-width:720px;margin:auto}
