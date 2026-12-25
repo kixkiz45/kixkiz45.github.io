@@ -108,3 +108,9 @@ figcaption{bottom:0;right:0}.sectionhead small{display:none}.sectionhead{margin-
 footer{padding-top:50px}.bottom{margin-top:62px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.engineering h3{font:400 clamp(30px,3vw,44px)/1.13 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.048em}
+.stack{margin:28px 0 0;display:grid;grid-template-columns:106px 1fr;align-items:baseline}
+.stack dt,.stack dd{margin:0;padding:12px 0;border-top:1px solid var(--rule);align-self:stretch}
+.stack dt{font:500 11px/1.8 monospace;color:var(--mint);text-transform:uppercase;letter-spacing:1px}
+.stack dd{color:#d7dfdc;font-size:15px;line-height:1.45}
+@media(max-width:900px){.engineering{grid-template-columns:1fr;gap:28px}.stack{grid-template-columns:98px 1fr}}

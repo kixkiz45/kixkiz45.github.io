@@ -7,7 +7,7 @@
 <title>Kissinger Kissi — Software Engineer &amp; Creative Technologist</title>
 <meta name="description" content="Kissinger Kissi builds full-stack applications, AI tools and narrative games. Explore his projects, play the demos and learn about his work.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="portfolio.css?v=3">
+<link rel="stylesheet" href="portfolio.css?v=4">
 <script defer src="portfolio.js?v=3"></script>
 </head>
 <body id="top">
@@ -55,20 +55,31 @@
 <h3 class="more">More projects</h3><div class="projects more-grid">
 <article><button class="visual extra story-art" data-gallery="5" aria-label="Storyd &nbsp; / &nbsp; 01–04 — Explore the feature artwork"><img loading="lazy" src="media/storyd-storyboard.webp" alt="Artists building a visual story around an open sketchbook"><span class="art-count">Storyd &nbsp; / &nbsp; 01–04</span><span class="expand">⤢</span></button><div class="type">Multimedia storytelling · Applied AI</div><h3>Storyd</h3><p>I built Storyd as an enterprise storytelling platform where creative teams can develop an idea into a script, a storyboard, an audio production or a video. Writers and artists can build characters, plan scenes and bring dialogue, artwork, voice and video together in one workspace. Seven specialist AI agents help review the story, while creators decide which changes to keep.</p><div class="links"><button data-gallery="5">Explore the artwork ↗</button></div></article>
 <article><button class="visual extra" data-gallery="2" aria-label="Enlarge Fieldar preview"><img loading="lazy" src="media/fieldar.jpg" alt="Fieldar’s new investigation workspace"><span class="expand">⤢</span></button><div class="type">Research and predictive modeling</div><h3>Fieldar</h3><p>I built Fieldar to test product ideas against public data. In one study, I used historical food prices in Kenya to test forecasts. Fieldar separates the accuracy of a prediction from questions that still need field research, like whether a household actually saves money.</p></article>
-<article><button class="visual extra" data-gallery="3" aria-label="Enlarge Gholdi preview"><img loading="lazy" src="media/gholdi.png" alt="Gholdi AI assistant for GhanaMoves"><span class="expand">⤢</span></button><div class="type">Content discovery for GhanaMoves</div><h3>Gholdi</h3><p>I helped fine-tune a compact Qwen model to surface culturally relevant content for Ghanaians around the world. My work connects editorial feedback, human review and the software people use to discover stories.</p></article>
+<article><button class="visual extra" data-gallery="3" aria-label="Enlarge Gholdi preview"><img loading="lazy" src="media/gholdi.png" alt="Gholdi AI assistant for GhanaMoves"><span class="expand">⤢</span></button><div class="type">Content discovery for GhanaMoves.com</div><h3>Gholdi</h3><p>I helped fine-tune a compact Qwen model to surface culturally relevant content for Ghanaians around the world. My work connects editorial feedback, human review and the software people use to discover stories.</p><div class="links"><a href="https://ghanamoves.com/">Visit GhanaMoves.com ↗</a></div></article>
 <article><button class="visual extra" data-gallery="4" aria-label="Enlarge End It preview"><img loading="lazy" src="media/endit.jpg" alt="End It prototype map with historical sample estimates, not current alerts"><span class="expand">⤢</span></button><div class="type">Mapping and community reporting · Prototype</div><h3>End It</h3><p>I developed a mobile-first early warning prototype for communities affected by armed violence in West Africa. It combines a MapLibre map, GeoJSON data, a queue for reviewing community reports, and Telegram and SMS alerts. The public preview uses a historical snapshot and sends no alerts.</p><div class="links"><a href="./end-it-demo/">Explore the map ↗</a><a href="https://github.com/kixkiz45/End-It">Code ↗</a></div></article></div>
 </section>
 <section id="about" class="shell section">
 <div class="sectionhead"><h2>About <em>me</em></h2><small>02 / Background</small></div>
-<div class="split"><h3>What does this look like from the other person’s point of view?</h3>
-<div><p>I studied psychology at the University at Albany. That question followed me into music production, where I worked with artists from the first idea through release. It still guides how I design software.</p>
-<p>When I switched careers, I found that I enjoyed testing a system as much as building it. I like finding the case that breaks an assumption, figuring out why it happened and writing a test that catches it next time.</p>
-<p>I’m pursuing my master’s in Software Development and Engineering at Pace University. My research interests include how language models lose track of context and how to measure whether a change makes them more reliable.</p></div></div>
+<div class="split engineering">
+<div>
+<h3>Full-stack software engineer focused on applied AI</h3>
+<dl class="stack">
+<dt>Frontend</dt><dd>React, TypeScript, JavaScript</dd>
+<dt>Backend</dt><dd>Java, Spring Boot, Python, Node.js, PostgreSQL</dd>
+<dt>Applied AI</dt><dd>LLM evaluation, fine-tuning, multi-agent systems</dd>
+<dt>Testing</dt><dd>JUnit, Playwright, regression testing</dd>
+</dl>
+</div>
+<div><p>I build web applications and AI tools, from the APIs that process data to the interfaces people use to make decisions. I’m pursuing an M.S. in Software Development and Engineering at Pace University and looking for opportunities in full-stack and applied AI engineering.</p>
+<p>On StrideFound, I owned the matching feature from the scoring algorithm to the React results page. I built a Spring Boot API that ranks reports across five criteria and wrote JUnit tests to verify the scores and catch false matches.</p>
+<p>In Storyd, I built safeguards for a problem that comes up when people work alongside AI. If an author revises a scene while seven agents are reviewing it, the editor blocks suggestions based on outdated text and preserves feedback on sections that haven’t changed.</p>
+<div class="links"><a href="https://github.com/kixkiz45">View my GitHub ↗</a><a href="https://www.linkedin.com/in/kissingerkissi/">Connect on LinkedIn ↗</a></div></div>
+</div>
 </section>
 <section id="experience" class="shell section">
 <div class="sectionhead"><h2>Experience</h2><small>03 / Practice</small></div>
 <div class="split"><h3>Work</h3><div>
-<div class="entry"><h4>GhanaMoves</h4><small>Technical project manager</small><p>I translate community needs into product requirements, build React and TypeScript features and coordinate testing.</p></div>
+<div class="entry" id="ghanamoves"><h4><a href="https://ghanamoves.com/">GhanaMoves.com ↗</a></h4><small>Technical project manager</small><p>I build React and TypeScript features for a community platform serving Ghanaians worldwide. I turn user feedback into engineering requirements, coordinate releases and work with the team to test features before they ship.</p><p>For Gholdi, the platform’s AI assistant, I help shape how editorial feedback and human review guide content discovery.</p></div>
 <div class="entry"><h4>Appsake</h4><small>Co-founder</small><p>I turn feedback into software requirements and oversee quality assurance and delivery across applications.</p></div>
 <div class="entry"><h4>Uber AI Solutions</h4><small>AI data evaluation</small><p>I’ve worked on data classification and annotation for generative AI training and evaluation.</p></div>
 </div></div>
@@ -81,7 +92,19 @@
 <p>One test paired a lost wallet with a water bottle. Both reports shared enough details to meet our original cutoff. I proposed raising the minimum score from 30 to 35, and our team adopted the change.</p>
 <div class="links"><a href="./stridefound-demo/">Try StrideFound ↗</a><a href="https://github.com/kixkiz45/Stridefound/tree/main/docs/matching">See the scoring rules ↗</a></div>
 </div>
-<div class="entry"><h4>University of Texas at Austin</h4><p>Advanced Certificate in Full-Stack Software Development · 2025</p></div>
+<div class="entry" id="ut-austin">
+<h4>University of Texas at Austin</h4>
+<p>McCombs School of Business</p>
+<p><strong>Advanced Certificate in Full-Stack Software Development</strong> · August 2025</p>
+<p>I built a food ordering platform with separate interfaces for customers and administrators. The project gave me experience with every layer of a web application, from the menus a customer browses to the database queries that populate them.</p>
+<dl class="stack">
+<dt>Frontend</dt><dd>I built dashboards, forms and navigation in React and used Redux to manage application state across pages.</dd>
+<dt>Backend</dt><dd>I developed REST APIs in Node.js and Express for restaurants, menus and user accounts. I implemented authentication, session handling and protected routes.</dd>
+<dt>Data</dt><dd>I designed MySQL and MongoDB schemas and wrote joins, aggregations and indexed queries to retrieve and update records.</dd>
+<dt>Testing</dt><dd>I checked API responses in Postman and wrote automated tests with Mocha and Chai for user accounts, food items, categories and cuisines.</dd>
+</dl>
+<div class="links"><a href="https://github.com/kixkiz45/food_order_app_node_server">Explore the Node.js API ↗</a><a href="https://github.com/kixkiz45/Unit-Testing-Assessment/tree/main/Foodorder_app_backend/test">View API tests ↗</a></div>
+</div>
 <div class="entry"><h4>University at Albany, SUNY</h4><p>B.A. in Psychology · 2018</p></div>
 </div></div>
 </section>
