@@ -1,7 +1,7 @@
 const galleries=[
  ['StrideFound',['login','Sign in with a sample account'],['home','Choose a task'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
  ['Every Stem Teaches Me',['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
- ['Fieldar',['fieldar','Start an investigation']],
+ ['Fieldar',['fieldar','Start an investigation'],['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves']],
  ['End It',['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
@@ -26,7 +26,7 @@ function slide(step){
 }
 document.querySelectorAll('[data-gallery]').forEach(button=>button.onclick=()=>{
  current=galleries[button.dataset.gallery]
- index=0
+ index=Number(button.dataset.start || 0)
  document.querySelector('#gallery-title').textContent=current[0]
  slide(0)
  dialog.showModal()
