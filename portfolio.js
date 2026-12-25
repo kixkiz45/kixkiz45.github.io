@@ -6,7 +6,7 @@ const galleries=[
  ['End It',['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Shared stroke · After Eclipse'],['eye','The Eye · Illustrated story'],['crossing','The first crossing'],['blue','The Eye · Follow the moving light'],['gold','Gold detour · Guide the ring'],['prints','Crescents and Monsoon'],['current','Current · Story scene']],
- ['GhanaMoves.com',['board-wide','Notice Board · Community listings'],['events','Community events'],['ghana','Community homepage']]
+ ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-home','Home'],['gm-business','Business']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -17,6 +17,8 @@ function slide(step){
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
  photo.src='media/'+file+(file.startsWith('storyd-')?'.webp':['gholdi','blue','gold','passage'].includes(file)?'.png':'.jpg')
+ dialog.classList.toggle('long-page',file.startsWith('gm-'))
+ photo.parentElement.scrollTop=0
  photo.alt=caption
  document.querySelector('#caption').textContent=(count>1?(index+1)+' / '+count+' · ':'')+caption
  prev.style.visibility=next.style.visibility=count>1?'visible':'hidden'
