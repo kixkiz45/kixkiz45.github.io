@@ -6,7 +6,6 @@ const galleries=[
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['GhanaMoves.com',['ghanamoves','A home away from home'],['gm-home-wide','Community notice board'],['gm-entertainment-wide','Entertainment'],['gm-news-wide','News']],
  ['Eden Must Hold',['eden-pair','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
@@ -19,7 +18,6 @@ function slide(step){
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
  photo.src='media/'+file+(file==='eden-pair'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
- dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
  document.querySelector('#caption').textContent=(count>1?(index+1)+' / '+count+' · ':'')+caption

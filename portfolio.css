@@ -127,9 +127,8 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 @media(max-width:480px){.eyebrow{gap:8px;letter-spacing:1px}.headshot{width:62px}.hero{padding-top:34px}}
 .more-grid .showcase .ghana-pair{aspect-ratio:200 / 69;display:flex;padding:0}
 .more-grid .ghana-pair img{position:static;flex:none;width:69%;height:100%;object-fit:cover;object-position:center;transform:none}
-.more-grid .ghana-pair img:nth-child(2){width:31%;object-fit:cover;object-position:50% 22%}
-dialog.long-page .preview-window{overflow:auto;max-height:67svh;overscroll-behavior:contain}
-dialog.long-page img{max-height:none}
+.ghana-pair>span{width:31%;height:100%;overflow:hidden}
+.more-grid .ghana-pair span img{display:block;width:100%;object-position:50% 21.75%;transform:scale(1.07)}
 
 .visual:is([data-gallery="3"],[data-gallery="8"]){aspect-ratio:2}
 .visual:is([data-gallery="3"],[data-gallery="8"]):hover img{transform:none}
