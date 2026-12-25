@@ -7,7 +7,7 @@ const galleries=[
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden-walk','Nethrava · Eight-direction sprite playback'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-scene','In-game combat · Animated characters in a shared scene']]
+ ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden-walk','Nethrava · Eight-direction sprite playback'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-east-gate','East Gate · Defending the golden tree'],['eden','Original title artwork']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
