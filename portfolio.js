@@ -4,7 +4,7 @@ const galleries=[
  ['Fieldar',['fieldar','Start an investigation']],
  ['Gholdi',['gholdi','GhanaMoves AI assistant']],
  ['End It',['endit','Historical prototype screen · Not a live alert map']],
- ['Storyd',['storyd-table','Creative council'],['storyd-storyboard','Storyboard'],['storyd-seed','Story seed'],['storyd-feature-inspiration','Inspiration library'],['storyd-approval','Author approval']],
+ ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Shared stroke · After Eclipse'],['eye','The Eye · Illustrated story'],['crossing','The first crossing'],['blue','The Eye · Follow the moving light'],['gold','Gold detour · Guide the ring'],['prints','Crescents and Monsoon'],['current','Current · Story scene']],
  ['GhanaMoves.com',['board-wide','Notice Board · Community listings'],['events','Community events'],['ghana','Community homepage']]
 ]

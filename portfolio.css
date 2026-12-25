@@ -74,7 +74,7 @@ article>p{margin:15px 0 22px;max-width:58ch}
 .more-grid .visual img{object-position:top}
 .more-grid .visual img[src$=png]{object-fit:contain;background:#021c34}
 .more-grid h3{font-size:32px}.more-grid article>p{margin-bottom:0}
-.more-grid .story-art img{object-position:center 38%}
+.more-grid .story-art img{object-position:center 10%}
 .art-count{position:absolute;left:16px;bottom:14px;background:#101414d9;border:1px solid #ffffff45;color:#fff5d4;border-radius:20px;padding:6px 13px;font:12px monospace}
 dialog:has(img[src*="storyd-"]){max-width:min(94vw,72svh)}
 .split{display:grid;grid-template-columns:42% 1fr;gap:8%}
@@ -118,7 +118,6 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 .stack dd{color:#d7dfdc;font-size:15px;line-height:1.45}
 @media(max-width:900px){.engineering{grid-template-columns:1fr;gap:28px}.stack{grid-template-columns:98px 1fr}}
 .more-grid .visual img[src$="passage.png"]{object-fit:cover;object-position:center;background:#0a1115}
-dialog:has(img[src$="storyd-table.webp"]){max-width:min(94vw,1080px)}
 .about-title{display:flex;align-items:center;gap:clamp(12px,2.6vw,42px)}
 .woven{width:clamp(96px,13vw,180px);aspect-ratio:1;position:relative}
 .more-grid article>.links{margin-top:auto;padding-top:22px}
