@@ -7,7 +7,7 @@ const galleries=[
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden-walk','Nethrava · Eight-direction sprite playback'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-east-gate','East Gate · Defending the golden tree'],['eden','Original title artwork']]
+ ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden','Original title artwork']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -17,7 +17,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(['eden-walk','eden-cyber'].includes(file)?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','eden-archer','passage'].includes(file)?'.png':'.jpg')
+ photo.src='media/'+file+(file==='eden-cyber'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','passage'].includes(file)?'.png':'.jpg')
  dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
@@ -151,3 +151,33 @@ reduced.addEventListener('change',()=>{enabled=!reduced.matches;syncReel()})
 new IntersectionObserver(([e])=>{reelVisible=e.isIntersecting;syncReel()}).observe(reel)
 new MutationObserver(syncReel).observe(dialog,{attributes:true,attributeFilter:['open']})
 document.addEventListener('visibilitychange',syncReel)
+
+const studies=document.querySelector('.study-player')
+const studyButton=studies.querySelector('.visual')
+const studyImage=studyButton.querySelector('img')
+const studyToggle=document.querySelector('#study-toggle')
+const studyNames=['Kenya forecast','Austin planner','NYC results']
+let studyIndex=0,studyTimer,studyVisible=false,rotateStudies=!reduced.matches
+function syncStudies(){
+ clearTimeout(studyTimer)
+ studyToggle.textContent=rotateStudies?'Pause':'Play'
+ if(!rotateStudies || !studyVisible || document.hidden || dialog.open || document.activeElement===studyButton)return
+ studyTimer=setTimeout(()=>{
+  studyIndex=(studyIndex+1)%3
+  const [file,caption]=galleries[2][studyIndex+1]
+  studyImage.src='media/'+file+'.jpg'
+  studyImage.alt=caption
+  studyButton.dataset.start=studyIndex+1
+  studyButton.setAttribute('aria-label','Enlarge '+studyNames[studyIndex])
+  studies.querySelector('span').textContent='0'+(studyIndex+1)+' / 03 · '+studyNames[studyIndex]
+  syncStudies()
+ },6500)
+}
+studyToggle.onclick=()=>{rotateStudies=!rotateStudies;syncStudies()}
+studyButton.onfocus=syncStudies
+studyButton.onblur=()=>requestAnimationFrame(syncStudies)
+reduced.addEventListener('change',()=>{rotateStudies=!reduced.matches;syncStudies()})
+document.addEventListener('visibilitychange',syncStudies)
+new MutationObserver(syncStudies).observe(dialog,{attributes:true,attributeFilter:['open']})
+new IntersectionObserver(([e])=>{studyVisible=e.intersectionRatio>=.35;syncStudies()},{threshold:[0,.35]}).observe(studies)
+syncStudies()
