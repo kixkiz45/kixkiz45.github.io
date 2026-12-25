@@ -71,7 +71,7 @@ article>p{margin:15px 0 22px;max-width:58ch}
 .more-grid .visual img{object-position:top}
 .more-grid .visual img[src$=png]{object-fit:contain;background:#021c34}
 .more-grid h3{font-size:32px}.more-grid article>p{margin-bottom:0}
-.more-grid .story-art img{object-position:center 58%}
+.more-grid .story-art img{object-position:center 38%}
 .art-count{position:absolute;left:16px;bottom:14px;background:#101414d9;border:1px solid #ffffff45;color:#fff5d4;border-radius:20px;padding:6px 13px;font:12px monospace}
 dialog:has(img[src*="storyd-"]){max-width:min(94vw,72svh)}
 .split{display:grid;grid-template-columns:42% 1fr;gap:8%}

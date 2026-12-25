@@ -4,7 +4,7 @@ const galleries=[
  ['Fieldar',['fieldar','Start an investigation']],
  ['Gholdi',['gholdi','GhanaMoves AI assistant']],
  ['End It',['endit','Historical prototype screen · Not a live alert map']],
- ['Storyd',['storyd-spark','The first spark'],['storyd-inspiration','The inspiration library'],['storyd-council','The creative council'],['storyd-world','A world takes shape']]
+ ['Storyd',['storyd-storyboard','Storyboard'],['storyd-seed','Story seed'],['storyd-feature-inspiration','Inspiration library'],['storyd-approval','Author approval']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
