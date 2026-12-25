@@ -139,3 +139,7 @@ dialog.long-page img{max-height:none}
 .projects article:last-child:nth-child(odd){grid-column:1/-1}
 .projects article:last-child:nth-child(odd) .triptych{aspect-ratio:2.6}
 @media(max-width:760px){.projects article:last-child:nth-child(odd) .triptych{aspect-ratio:1.6}}
+.eden-player{position:relative}
+.eden-player .visual[data-gallery="8"]{aspect-ratio:720/390;background:#050e1a}
+.eden-player video{display:block;width:100%;height:100%;object-fit:contain}
+#eden-toggle{position:absolute;right:12px;bottom:10px;border:1px solid #aacbd780;background:#081320ed;color:white;padding:7px 12px;border-radius:18px;font-size:13px}

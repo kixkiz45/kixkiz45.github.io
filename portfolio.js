@@ -7,7 +7,7 @@ const galleries=[
  ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
  ['GhanaMoves.com',['gm-marketplace','Notice Board'],['gm-tech','Tech Space'],['gm-business','Business']],
- ['Eden Must Hold',['eden-walk','Nethrava · Eight-direction sprite playback'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-scene','In-game combat · Animated characters in a shared scene']]
+ ['Eden Must Hold',['eden-cyber','Cybernetic units · Eight-direction playback'],['eden-walk','Nethrava · Eight-direction sprite playback'],['eden-archer','Dawnwatch archer · Flight poses from multiple angles'],['eden-atlas','Companion sprite atlas · Frames grouped by character'],['eden-scene','In-game combat · Animated characters in a shared scene']]
 ]
 const dialog=document.querySelector('dialog')
 const prev=document.querySelector('#prev'),next=document.querySelector('#next')
@@ -17,7 +17,7 @@ function slide(step){
  index=(index+step+count)%count
  const [file,caption]=current[index+1]
  const photo=document.querySelector('#preview')
- photo.src='media/'+file+(file==='eden-walk'?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','eden-archer','passage'].includes(file)?'.png':'.jpg')
+ photo.src='media/'+file+(['eden-walk','eden-cyber'].includes(file)?'.gif':file.startsWith('storyd-')?'.webp':['gholdi-search','eden','eden-archer','passage'].includes(file)?'.png':'.jpg')
  dialog.classList.toggle('long-page',file.startsWith('gm-'))
  photo.parentElement.scrollTop=0
  photo.alt=caption
@@ -136,3 +136,18 @@ new ResizeObserver(()=>{
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas)
 document.addEventListener('visibilitychange',sync)
 reduced.onchange=()=>{playing=!reduced.matches;sync()}
+
+const reel=document.querySelector('.eden-player video')
+const toggle=document.querySelector('#eden-toggle')
+let enabled=!reduced.matches, reelVisible=false
+function syncReel(){
+ if(enabled && reelVisible && !document.hidden && !dialog.open) reel.play().catch(()=>{})
+ else reel.pause()
+}
+toggle.onclick=()=>{enabled=reel.paused;syncReel()}
+reel.onplaying=()=>toggle.textContent='Pause'
+reel.onpause=()=>toggle.textContent='Play'
+reduced.addEventListener('change',()=>{enabled=!reduced.matches;syncReel()})
+new IntersectionObserver(([e])=>{reelVisible=e.isIntersecting;syncReel()}).observe(reel)
+new MutationObserver(syncReel).observe(dialog,{attributes:true,attributeFilter:['open']})
+document.addEventListener('visibilitychange',syncReel)
