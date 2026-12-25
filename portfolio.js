@@ -1,16 +1,20 @@
 const galleries=[
  ['StrideFound',['login','Sign in with a sample account'],['browse','Search campus reports'],['matches','Compare ranked matches'],['admin','Review a report']],
  ['Every Stem Teaches Me',['stem-notes','Notes · What would you take to a new city?'],['cover','Title screen'],['story','The chipped cup'],['puzzle','Flower arrangement'],['loom','The little loom'],['tree','The apple tree']],
- ['Fieldar',['fieldar','Start an investigation'],['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
+ ['Fieldar',['fieldar','Start an investigation'],
+  ['fieldar-team','Fieldar · Proposal review team'],
+  ['study-kenya','Kenya · The last observed price narrowly beat the model on 1,477 test cases.'],['study-austin','Austin · The forecast of 240 requests fell below the 250-request alert threshold.'],['study-nyc','NYC · Deed filing estimates vs. recorded counts. Chart reconstructed from saved results.']],
  ['Gholdi',['gholdi-search','Conversational search for GhanaMoves'],
   ['gholdi-open','Opening Ask Gholdi on GhanaMoves'],
   ['gholdi-cape','Cape Coast · Recommendations and local results'],
   ['gholdi-os','Gholdi OS · Local knowledge base'],
   ['gholdi-atlas','Gholdi OS · Connections across Ghanaian content']],
  ['End It',['endit-nigeria','Nigeria · Archived reports and historical estimates'],['endit-north','Northern Nigeria · Historical map overview'],['endit','Historical prototype screen · Not a live alert map']],
- ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library']],
+ ['Storyd',['storyd-seed','Story Seed'],['storyd-feature-inspiration','Inspiration Library'],
+  ['storyd-storyboard','Storyboard'],['storyd-table','The writers’ table'],
+  ['storyd-world','World building'],['storyd-approval','Approval']],
  ['Passage',['passage','Game preview'],['prints','Artwork']],
- ['Eden Must Hold',['eden-studio','Spliced Trooper and Nethrava · Eight-direction playback'],['eden','Original title artwork']],
+ ['Eden Must Hold',['eden-studio','Spliced Trooper, Scout and Maul · Eight directions'],['eden','Original title artwork']],
  ['Co-op City Parking',['parking','Einstein Loop · Simulated arrival forecast']]
 ]
 const dialog=document.querySelector('dialog')
@@ -27,7 +31,7 @@ function slide(step){
  photo.style.display=videoSlide?'none':''
  studio.hidden=!videoSlide
  if(videoSlide){
-   if(!studio.src)studio.src='media/eden-studio.mp4'
+   if(!studio.src)studio.src=reel.currentSrc||reel.src
    studio.currentTime=reel.currentTime
    if(!reduced.matches)studio.play().catch(()=>{})
  }else studio.pause()
