@@ -179,3 +179,28 @@ footer{padding-top:50px}.bottom{margin-top:62px}
 }
 
 dialog:has(img[src*="gholdi-open"]),dialog:has(img[src*="gholdi-cape"]){max-width:min(94vw,46svh)}
+
+#work-roles,#education{grid-template-columns:100%;gap:30px}
+#work-roles>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 6%}
+#work-roles .entry{margin:0;border-top:1px solid var(--rule);padding-top:22px}
+#work-roles small{display:block;margin-block:6px 12px}
+#experience #work-roles p{max-width:none}
+#services{grid-template-columns:22% 1fr;gap:4%}
+#education .entry{position:relative;padding-left:clamp(86px,9vw,132px);padding-block:28px;margin:0;border-top:1px solid var(--rule)}
+.school-mark{position:absolute;top:30px;left:0;object-fit:contain;border-radius:12px}
+#education p{max-width:82ch}
+#education p+p{margin-top:10px}
+@media(max-width:850px){
+ #work-roles>div,#services{grid-template-columns:100%;gap:24px}
+ #education .entry{padding-left:0}
+ .school-mark{width:44px;height:44px;top:26px;border-radius:8px}
+ #education h4{padding-left:58px;min-height:44px;display:flex;align-items:center;font-size:21px;margin-bottom:16px}
+}
+@media(min-width:851px){
+ #work-roles>div{row-gap:0}
+ #work-roles .entry{display:grid;grid-row:span 3;grid-template-rows:subgrid;padding-bottom:28px}
+ #work-roles .entry p{margin-top:0}
+ #work-roles .entry:nth-child(n+3){padding-bottom:0}
+}
+#pace .school-mark{background:#ffcf36;padding:5px;box-sizing:border-box}
+#work-roles .entry p{align-self:start}
