@@ -10,10 +10,6 @@
  resize()
  const field=document.querySelector('#fFind')
  if(!field)return
- if(ha){
-   field.placeholder='Nemo wuri, misali Tsafe'
-   field.setAttribute('aria-label','Nemo ƙaramar hukuma')
- }
  const voice=document.createElement('button')
  voice.textContent=(ha?'Bincike da murya':'Voice search')
  voice.className='voice-search'
