@@ -10,7 +10,17 @@
 <link rel="stylesheet" href="portfolio.css?v=39">
 <script defer src="portfolio.js?v=42"></script>
 <script defer src="crystals.js?v=3"></script>
-<link rel="stylesheet" href="switch.css?v=2"><script defer src="switch.js"></script><link rel="stylesheet" href="index-five.css?v=7"><script defer src="index-five.js"></script><link rel="stylesheet" href="professional.css"><link rel="stylesheet" href="hiring.css?v=10-emerald"><style>.intro .buttons{flex-wrap:wrap;column-gap:clamp(14px,1.5vw,24px)}.intro .buttons a{white-space:nowrap}@media(max-width:540px){.intro .buttons{display:grid;grid-template-columns:max-content max-content;gap:16px 26px}}</style></head>
+<link rel="stylesheet" href="switch.css?v=2"><script defer src="switch.js"></script><link rel="stylesheet" href="index-five.css?v=7"><script defer src="index-five.js"></script><link rel="stylesheet" href="professional.css"><link rel="stylesheet" href="hiring.css?v=10-emerald"><style>
+.intro .buttons{display:grid;grid-template-columns:repeat(3,max-content);gap:12px clamp(16px,1.65vw,26px);justify-items:center}
+.intro .buttons a{white-space:nowrap}
+.intro .buttons .linkedin{grid-column:2/4}
+@media(max-width:540px),(min-width:851px) and (max-width:980px){
+.intro .buttons{grid-template-columns:repeat(2,max-content);gap:13px 26px}
+.intro .buttons :is(.primary,.linkedin){grid-column:1/-1}
+}
+#co-op-city .parking-stage iframe{height:calc(clamp(510px,61svh,770px) + 136px)}
+@media(max-width:650px){#co-op-city .parking-stage iframe{height:calc(clamp(520px,63svh,680px) + 124px)}}
+</style></head>
 <body id="top">
 <canvas id="flight" aria-hidden="true"></canvas>
 <canvas id="wind" aria-hidden="true"></canvas>
