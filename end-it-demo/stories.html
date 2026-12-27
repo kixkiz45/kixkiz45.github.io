@@ -157,10 +157,11 @@
 <nav id="mnav"><a href="index.html"><i>🗺</i>Map</a><a href="stories.html" class="on"><i>📰</i>Stories</a><a href="#" class="report-btn rep"><i>📣</i>Report</a>
   <a href="#" data-jump="missing"><i>🔎</i>Missing</a><a href="#" data-jump="hero"><i>🕯️</i>Heroes</a></nav>
 
+<script src="language.js"></script>
 <script>
 (function () {
   const F = window.BB_FEED, $ = id => document.getElementById(id);
-  const LANG = (() => { try { return localStorage.getItem('bb.lang') || 'en'; } catch (e) { return 'en'; } })();
+  const LANG = document.documentElement.lang;
   const T = (en, ha) => LANG === 'ha' && ha ? ha : en;   // Hausa wording: please have a native speaker review
   if (LANG === 'ha') { document.documentElement.lang = 'ha'; document.querySelectorAll('[data-l]').forEach(el => el.textContent = el.dataset.l); }
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -273,5 +274,5 @@
 })();
 </script>
 
-<script src="archive.js"></script></body>
+<script src="archive.js?v=ha1"></script></body>
 </html>
